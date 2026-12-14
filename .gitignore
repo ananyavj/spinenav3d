@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# data, checkpoints and outputs (regenerate with the scripts)
+/data/
+/runs/
+/outputs/
+*.pt
+*.nii
+*.nii.gz
+*.stl
+*.obj
+!assets/*

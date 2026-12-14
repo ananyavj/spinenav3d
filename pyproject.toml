@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spinenav3d"
+version = "0.1.0"
+description = "Multi-task 3D CT spine segmentation & vertebra landmark detection, 3D reconstruction, DRR synthesis and 2D/3D registration"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = [
+  "torch>=2.3", "numpy>=1.24", "scipy>=1.10", "scikit-image>=0.21", "matplotlib>=3.7",
+  "nibabel>=5.0", "pydicom>=2.4", "pyyaml>=6.0", "tqdm>=4.65",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4", "ruff>=0.4"]
+
+[tool.setuptools.packages.find]
+include = ["spinenav*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 120

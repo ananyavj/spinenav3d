@@ -1,0 +1,8673 @@
+{
+"regions": {
+"column": "Vertebral column",
+"back": "Back muscles",
+"head": "Head & neck",
+"thorax": "Thorax",
+"abdomen": "Abdomen",
+"pelvis": "Pelvis & hip",
+"upper": "Upper limb",
+"lower": "Lower limb"
+},
+"structures": [
+{
+"id": "BP24",
+"name": "Left costal cartilage",
+"kind": "cartilage",
+"region": "thorax",
+"side": "left",
+"note": "Hyaline cartilage joining a rib to the sternum; gives the thoracic cage its elasticity for breathing.",
+"center": [
+0.0813,
+1.0749,
+0.158
+]
+},
+{
+"id": "BP28",
+"name": "Right costal cartilage",
+"kind": "cartilage",
+"region": "thorax",
+"side": "right",
+"note": "Hyaline cartilage joining a rib to the sternum; gives the thoracic cage its elasticity for breathing.",
+"center": [
+-0.0828,
+1.075,
+0.1585
+]
+},
+{
+"id": "BP44",
+"name": "Humeral head of left extensor carpi ulnaris",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+0.2277,
+0.9254,
+0.0847
+]
+},
+{
+"id": "BP45",
+"name": "Humeral head of right extensor carpi ulnaris",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+-0.2291,
+0.9252,
+0.0845
+]
+},
+{
+"id": "BP46",
+"name": "Ulnar head of left extensor carpi ulnaris",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+0.2282,
+0.8786,
+0.0913
+]
+},
+{
+"id": "BP47",
+"name": "Ulnar head of right extensor carpi ulnaris",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+-0.2295,
+0.8785,
+0.0913
+]
+},
+{
+"id": "FMA10014",
+"name": "Ninth thoracic vertebra",
+"kind": "bone",
+"region": "column",
+"side": "midline",
+"note": "Thoracic vertebra: heart-shaped body with costal facets for the ribs and a long, downward-sloping spinous process.",
+"center": [
+-0.0013,
+1.1763,
+0.0411
+]
+},
+{
+"id": "FMA10037",
+"name": "Tenth thoracic vertebra",
+"kind": "bone",
+"region": "column",
+"side": "midline",
+"note": "Thoracic vertebra: heart-shaped body with costal facets for the ribs and a long, downward-sloping spinous process.",
+"center": [
+-0.0019,
+1.1466,
+0.0464
+]
+},
+{
+"id": "FMA10059",
+"name": "Eleventh thoracic vertebra",
+"kind": "bone",
+"region": "column",
+"side": "midline",
+"note": "Thoracic vertebra: heart-shaped body with costal facets for the ribs and a long, downward-sloping spinous process.",
+"center": [
+-0.0012,
+1.119,
+0.0544
+]
+},
+{
+"id": "FMA10081",
+"name": "Twelfth thoracic vertebra",
+"kind": "bone",
+"region": "column",
+"side": "midline",
+"note": "Thoracic vertebra: heart-shaped body with costal facets for the ribs and a long, downward-sloping spinous process.",
+"center": [
+-0.0006,
+1.0897,
+0.062
+]
+},
+{
+"id": "FMA10458",
+"name": "Intervertebral disk of first thoracic vertebra",
+"kind": "disc",
+"region": "column",
+"side": "midline",
+"note": "Thoracic vertebra: heart-shaped body with costal facets for the ribs and a long, downward-sloping spinous process.",
+"center": [
+-0.0018,
+1.3665,
+0.0729
+]
+},
+{
+"id": "FMA12519",
+"name": "Atlas",
+"kind": "bone",
+"region": "column",
+"side": "midline",
+"note": "C1. A ring of bone with no vertebral body that carries the skull; nodding movements happen at the atlanto-occipital joint.",
+"center": [
+-0.0002,
+1.4808,
+0.0771
+]
+},
+{
+"id": "FMA12520",
+"name": "Axis",
+"kind": "bone",
+"region": "column",
+"side": "midline",
+"note": "C2. Its odontoid process (dens) projects up into the atlas and is the pivot for most head rotation.",
+"center": [
+-0.0004,
+1.4684,
+0.0727
+]
+},
+{
+"id": "FMA12521",
+"name": "Third cervical vertebra",
+"kind": "bone",
+"region": "column",
+"side": "midline",
+"note": "Cervical vertebra: small body, bifid spinous process and foramina transversaria that carry the vertebral arteries.",
+"center": [
+-0.0006,
+1.4455,
+0.0718
+]
+},
+{
+"id": "FMA12522",
+"name": "Fourth cervical vertebra",
+"kind": "bone",
+"region": "column",
+"side": "midline",
+"note": "Cervical vertebra: small body, bifid spinous process and foramina transversaria that carry the vertebral arteries.",
+"center": [
+-0.0008,
+1.4327,
+0.072
+]
+},
+{
+"id": "FMA12523",
+"name": "Fifth cervical vertebra",
+"kind": "bone",
+"region": "column",
+"side": "midline",
+"note": "Cervical vertebra: small body, bifid spinous process and foramina transversaria that carry the vertebral arteries.",
+"center": [
+-0.0009,
+1.4202,
+0.0692
+]
+},
+{
+"id": "FMA12524",
+"name": "Sixth cervical vertebra",
+"kind": "bone",
+"region": "column",
+"side": "midline",
+"note": "Cervical vertebra: small body, bifid spinous process and foramina transversaria that carry the vertebral arteries.",
+"center": [
+-0.0009,
+1.4064,
+0.0639
+]
+},
+{
+"id": "FMA12525",
+"name": "Seventh cervical vertebra",
+"kind": "bone",
+"region": "column",
+"side": "midline",
+"note": "Cervical vertebra: small body, bifid spinous process and foramina transversaria that carry the vertebral arteries.",
+"center": [
+-0.0019,
+1.3931,
+0.057
+]
+},
+{
+"id": "FMA13072",
+"name": "First lumbar vertebra",
+"kind": "bone",
+"region": "column",
+"side": "midline",
+"note": "Lumbar vertebra: large, kidney-shaped body built to carry body weight; the commonest level for disc herniation is L4\u2013L5 / L5\u2013S1.",
+"center": [
+-0.002,
+1.0558,
+0.0695
+]
+},
+{
+"id": "FMA13073",
+"name": "Second lumbar vertebra",
+"kind": "bone",
+"region": "column",
+"side": "midline",
+"note": "Lumbar vertebra: large, kidney-shaped body built to carry body weight; the commonest level for disc herniation is L4\u2013L5 / L5\u2013S1.",
+"center": [
+-0.0018,
+1.0276,
+0.0745
+]
+},
+{
+"id": "FMA13074",
+"name": "Third lumbar vertebra",
+"kind": "bone",
+"region": "column",
+"side": "midline",
+"note": "Lumbar vertebra: large, kidney-shaped body built to carry body weight; the commonest level for disc herniation is L4\u2013L5 / L5\u2013S1.",
+"center": [
+-0.0012,
+0.9979,
+0.0753
+]
+},
+{
+"id": "FMA13075",
+"name": "Fourth lumbar vertebra",
+"kind": "bone",
+"region": "column",
+"side": "midline",
+"note": "Lumbar vertebra: large, kidney-shaped body built to carry body weight; the commonest level for disc herniation is L4\u2013L5 / L5\u2013S1.",
+"center": [
+-0.0007,
+0.9706,
+0.0748
+]
+},
+{
+"id": "FMA13076",
+"name": "Fifth lumbar vertebra",
+"kind": "bone",
+"region": "column",
+"side": "midline",
+"note": "Lumbar vertebra: large, kidney-shaped body built to carry body weight; the commonest level for disc herniation is L4\u2013L5 / L5\u2013S1.",
+"center": [
+-0.0014,
+0.9386,
+0.0695
+]
+},
+{
+"id": "FMA13295",
+"name": "Diaphragm",
+"kind": "muscle",
+"region": "thorax",
+"side": "midline",
+"note": "Main muscle of inspiration (phrenic nerve, C3\u2013C5); separates the thoracic and abdominal cavities.",
+"center": [
+-0.001,
+1.1012,
+0.115
+]
+},
+{
+"id": "FMA13322",
+"name": "Right clavicle",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "S-shaped strut between sternum and scapula; the most commonly fractured bone in the body.",
+"center": [
+-0.0807,
+1.3493,
+0.097
+]
+},
+{
+"id": "FMA13323",
+"name": "Left clavicle",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "S-shaped strut between sternum and scapula; the most commonly fractured bone in the body.",
+"center": [
+0.0794,
+1.3493,
+0.097
+]
+},
+{
+"id": "FMA13336",
+"name": "Right external oblique",
+"kind": "muscle",
+"region": "abdomen",
+"side": "right",
+"note": "Layer of the anterolateral abdominal wall; flexes and rotates the trunk and raises intra-abdominal pressure.",
+"center": [
+-0.0716,
+1.0189,
+0.1284
+]
+},
+{
+"id": "FMA13337",
+"name": "Left external oblique",
+"kind": "muscle",
+"region": "abdomen",
+"side": "left",
+"note": "Layer of the anterolateral abdominal wall; flexes and rotates the trunk and raises intra-abdominal pressure.",
+"center": [
+0.07,
+1.0194,
+0.129
+]
+},
+{
+"id": "FMA13346",
+"name": "Right sternohyoid",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Supra- or infrahyoid structure moving the hyoid bone and larynx during swallowing and speech.",
+"center": [
+-0.0156,
+1.3846,
+0.1246
+]
+},
+{
+"id": "FMA13347",
+"name": "Left sternohyoid",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Supra- or infrahyoid structure moving the hyoid bone and larynx during swallowing and speech.",
+"center": [
+0.0143,
+1.3846,
+0.1245
+]
+},
+{
+"id": "FMA13348",
+"name": "Right omohyoid",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Supra- or infrahyoid structure moving the hyoid bone and larynx during swallowing and speech.",
+"center": [
+-0.0566,
+1.3857,
+0.0852
+]
+},
+{
+"id": "FMA13349",
+"name": "Left omohyoid",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Supra- or infrahyoid structure moving the hyoid bone and larynx during swallowing and speech.",
+"center": [
+0.0553,
+1.3857,
+0.0853
+]
+},
+{
+"id": "FMA13350",
+"name": "Right sternothyroid",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Structure of the head and neck.",
+"center": [
+-0.0135,
+1.3722,
+0.1203
+]
+},
+{
+"id": "FMA13351",
+"name": "Left sternothyroid",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Structure of the head and neck.",
+"center": [
+0.0122,
+1.3722,
+0.1203
+]
+},
+{
+"id": "FMA13352",
+"name": "Right thyrohyoid",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Supra- or infrahyoid structure moving the hyoid bone and larynx during swallowing and speech.",
+"center": [
+-0.0138,
+1.4217,
+0.1169
+]
+},
+{
+"id": "FMA13353",
+"name": "Left thyrohyoid",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Supra- or infrahyoid structure moving the hyoid bone and larynx during swallowing and speech.",
+"center": [
+0.0126,
+1.4218,
+0.1169
+]
+},
+{
+"id": "FMA13358",
+"name": "Right latissimus dorsi",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Broad back muscle (thoracodorsal nerve); extends, adducts and medially rotates the arm.",
+"center": [
+-0.089,
+1.0876,
+0.0316
+]
+},
+{
+"id": "FMA13359",
+"name": "Left latissimus dorsi",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Broad back muscle (thoracodorsal nerve); extends, adducts and medially rotates the arm.",
+"center": [
+0.0888,
+1.0873,
+0.0315
+]
+},
+{
+"id": "FMA13375",
+"name": "Right pectoralis minor",
+"kind": "muscle",
+"region": "thorax",
+"side": "right",
+"note": "Stabilises the scapula by pulling it forward and down against the thorax.",
+"center": [
+-0.1039,
+1.2757,
+0.1257
+]
+},
+{
+"id": "FMA13376",
+"name": "Left pectoralis minor",
+"kind": "muscle",
+"region": "thorax",
+"side": "left",
+"note": "Stabilises the scapula by pulling it forward and down against the thorax.",
+"center": [
+0.1023,
+1.2758,
+0.1255
+]
+},
+{
+"id": "FMA13377",
+"name": "Right rectus abdominis",
+"kind": "muscle",
+"region": "abdomen",
+"side": "right",
+"note": "Flexes the trunk; its tendinous intersections create the 'six-pack' appearance.",
+"center": [
+-0.0419,
+1.0079,
+0.1775
+]
+},
+{
+"id": "FMA13378",
+"name": "Left rectus abdominis",
+"kind": "muscle",
+"region": "abdomen",
+"side": "left",
+"note": "Flexes the trunk; its tendinous intersections create the 'six-pack' appearance.",
+"center": [
+0.0362,
+1.008,
+0.1779
+]
+},
+{
+"id": "FMA13381",
+"name": "Right rhomboid major",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Retracts and elevates the scapula, holding it against the thoracic wall (dorsal scapular nerve).",
+"center": [
+-0.0422,
+1.2937,
+0.0031
+]
+},
+{
+"id": "FMA13382",
+"name": "Left rhomboid major",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Retracts and elevates the scapula, holding it against the thoracic wall (dorsal scapular nerve).",
+"center": [
+0.0418,
+1.2934,
+0.0044
+]
+},
+{
+"id": "FMA13383",
+"name": "Right rhomboid minor",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Retracts and elevates the scapula, holding it against the thoracic wall (dorsal scapular nerve).",
+"center": [
+-0.0312,
+1.3523,
+0.0156
+]
+},
+{
+"id": "FMA13384",
+"name": "Left rhomboid minor",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Retracts and elevates the scapula, holding it against the thoracic wall (dorsal scapular nerve).",
+"center": [
+0.031,
+1.3522,
+0.0169
+]
+},
+{
+"id": "FMA13388",
+"name": "Right scalenus posterior",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Scalene muscle: flexes the neck and raises the first two ribs; the brachial plexus passes between the anterior and middle scalenes.",
+"center": [
+-0.0468,
+1.3914,
+0.0727
+]
+},
+{
+"id": "FMA13389",
+"name": "Left scalenus posterior",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Scalene muscle: flexes the neck and raises the first two ribs; the brachial plexus passes between the anterior and middle scalenes.",
+"center": [
+0.0461,
+1.3912,
+0.0727
+]
+},
+{
+"id": "FMA13390",
+"name": "Right scalenus medius",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Scalene muscle: flexes the neck and raises the first two ribs; the brachial plexus passes between the anterior and middle scalenes.",
+"center": [
+-0.0384,
+1.4093,
+0.0842
+]
+},
+{
+"id": "FMA13391",
+"name": "Left scalenus medius",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Scalene muscle: flexes the neck and raises the first two ribs; the brachial plexus passes between the anterior and middle scalenes.",
+"center": [
+0.0371,
+1.4089,
+0.0841
+]
+},
+{
+"id": "FMA13392",
+"name": "Right scalenus anterior",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Scalene muscle: flexes the neck and raises the first two ribs; the brachial plexus passes between the anterior and middle scalenes.",
+"center": [
+-0.0372,
+1.3931,
+0.097
+]
+},
+{
+"id": "FMA13393",
+"name": "Left scalenus anterior",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Scalene muscle: flexes the neck and raises the first two ribs; the brachial plexus passes between the anterior and middle scalenes.",
+"center": [
+0.0363,
+1.3929,
+0.0971
+]
+},
+{
+"id": "FMA13395",
+"name": "Right scapula",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Shoulder blade; its glenoid cavity forms the socket of the shoulder joint.",
+"center": [
+-0.1141,
+1.2808,
+0.0437
+]
+},
+{
+"id": "FMA13396",
+"name": "Left scapula",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Shoulder blade; its glenoid cavity forms the socket of the shoulder joint.",
+"center": [
+0.1126,
+1.2807,
+0.0439
+]
+},
+{
+"id": "FMA13398",
+"name": "Right serratus anterior",
+"kind": "muscle",
+"region": "thorax",
+"side": "right",
+"note": "Protracts the scapula and holds it to the chest wall; paralysis causes a 'winged scapula' (long thoracic nerve).",
+"center": [
+-0.1023,
+1.2315,
+0.0744
+]
+},
+{
+"id": "FMA13399",
+"name": "Left serratus anterior",
+"kind": "muscle",
+"region": "thorax",
+"side": "left",
+"note": "Protracts the scapula and holds it to the chest wall; paralysis causes a 'winged scapula' (long thoracic nerve).",
+"center": [
+0.1009,
+1.2313,
+0.0746
+]
+},
+{
+"id": "FMA13403",
+"name": "Right serratus posterior superior",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Thin respiratory muscle of the intermediate back layer, attaching to the ribs.",
+"center": [
+-0.0502,
+1.3437,
+0.039
+]
+},
+{
+"id": "FMA13404",
+"name": "Left serratus posterior superior",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Thin respiratory muscle of the intermediate back layer, attaching to the ribs.",
+"center": [
+0.05,
+1.344,
+0.0394
+]
+},
+{
+"id": "FMA13405",
+"name": "Right serratus posterior inferior",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Thin respiratory muscle of the intermediate back layer, attaching to the ribs.",
+"center": [
+-0.0532,
+1.0625,
+0.024
+]
+},
+{
+"id": "FMA13406",
+"name": "Left serratus posterior inferior",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Thin respiratory muscle of the intermediate back layer, attaching to the ribs.",
+"center": [
+0.053,
+1.0625,
+0.0241
+]
+},
+{
+"id": "FMA13408",
+"name": "Right sternocleidomastoid",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Turns the head to the opposite side and flexes the neck; divides the neck into anterior and posterior triangles.",
+"center": [
+-0.0322,
+1.4186,
+0.1052
+]
+},
+{
+"id": "FMA13409",
+"name": "Left sternocleidomastoid",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Turns the head to the opposite side and flexes the neck; divides the neck into anterior and posterior triangles.",
+"center": [
+0.031,
+1.419,
+0.1053
+]
+},
+{
+"id": "FMA13411",
+"name": "Left subclavius",
+"kind": "muscle",
+"region": "thorax",
+"side": "left",
+"note": "Structure of the thoracic wall.",
+"center": [
+0.0617,
+1.3413,
+0.1154
+]
+},
+{
+"id": "FMA13412",
+"name": "Right subclavius",
+"kind": "muscle",
+"region": "thorax",
+"side": "right",
+"note": "Structure of the thoracic wall.",
+"center": [
+-0.0629,
+1.3413,
+0.1153
+]
+},
+{
+"id": "FMA13414",
+"name": "Right subscapularis",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Shoulder blade; its glenoid cavity forms the socket of the shoulder joint.",
+"center": [
+-0.1146,
+1.2795,
+0.0458
+]
+},
+{
+"id": "FMA13415",
+"name": "Left subscapularis",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Shoulder blade; its glenoid cavity forms the socket of the shoulder joint.",
+"center": [
+0.1132,
+1.2794,
+0.0459
+]
+},
+{
+"id": "FMA13495",
+"name": "Intervertebral disk of second thoracic vertebra",
+"kind": "disc",
+"region": "column",
+"side": "midline",
+"note": "Thoracic vertebra: heart-shaped body with costal facets for the ribs and a long, downward-sloping spinous process.",
+"center": [
+-0.0019,
+1.347,
+0.066
+]
+},
+{
+"id": "FMA13500",
+"name": "Intervertebral disk of third thoracic vertebra",
+"kind": "disc",
+"region": "column",
+"side": "midline",
+"note": "Thoracic vertebra: heart-shaped body with costal facets for the ribs and a long, downward-sloping spinous process.",
+"center": [
+-0.0019,
+1.3269,
+0.0581
+]
+},
+{
+"id": "FMA13501",
+"name": "Intervertebral disk of fourth thoracic vertebra",
+"kind": "disc",
+"region": "column",
+"side": "midline",
+"note": "Thoracic vertebra: heart-shaped body with costal facets for the ribs and a long, downward-sloping spinous process.",
+"center": [
+-0.0018,
+1.3048,
+0.0519
+]
+},
+{
+"id": "FMA13502",
+"name": "Intervertebral disk of fifth thoracic vertebra",
+"kind": "disc",
+"region": "column",
+"side": "midline",
+"note": "Thoracic vertebra: heart-shaped body with costal facets for the ribs and a long, downward-sloping spinous process.",
+"center": [
+-0.0017,
+1.28,
+0.0496
+]
+},
+{
+"id": "FMA13503",
+"name": "Intervertebral disk of sixth thoracic vertebra",
+"kind": "disc",
+"region": "column",
+"side": "midline",
+"note": "Thoracic vertebra: heart-shaped body with costal facets for the ribs and a long, downward-sloping spinous process.",
+"center": [
+-0.0017,
+1.2541,
+0.0485
+]
+},
+{
+"id": "FMA13504",
+"name": "Intervertebral disk of seventh thoracic vertebra",
+"kind": "disc",
+"region": "column",
+"side": "midline",
+"note": "Thoracic vertebra: heart-shaped body with costal facets for the ribs and a long, downward-sloping spinous process.",
+"center": [
+-0.0018,
+1.2267,
+0.0512
+]
+},
+{
+"id": "FMA13505",
+"name": "Intervertebral disk of eighth thoracic vertebra",
+"kind": "disc",
+"region": "column",
+"side": "midline",
+"note": "Thoracic vertebra: heart-shaped body with costal facets for the ribs and a long, downward-sloping spinous process.",
+"center": [
+-0.0019,
+1.2007,
+0.0554
+]
+},
+{
+"id": "FMA13506",
+"name": "Intervertebral disk of ninth thoracic vertebra",
+"kind": "disc",
+"region": "column",
+"side": "midline",
+"note": "Thoracic vertebra: heart-shaped body with costal facets for the ribs and a long, downward-sloping spinous process.",
+"center": [
+-0.0008,
+1.1722,
+0.0605
+]
+},
+{
+"id": "FMA13507",
+"name": "Intervertebral disk of tenth thoracic vertebra",
+"kind": "disc",
+"region": "column",
+"side": "midline",
+"note": "Thoracic vertebra: heart-shaped body with costal facets for the ribs and a long, downward-sloping spinous process.",
+"center": [
+-0.0009,
+1.1449,
+0.0684
+]
+},
+{
+"id": "FMA13508",
+"name": "Intervertebral disk of eleventh thoracic vertebra",
+"kind": "disc",
+"region": "column",
+"side": "midline",
+"note": "Thoracic vertebra: heart-shaped body with costal facets for the ribs and a long, downward-sloping spinous process.",
+"center": [
+-0.0011,
+1.1149,
+0.0769
+]
+},
+{
+"id": "FMA13509",
+"name": "Intervertebral disk of twelfth thoracic vertebra",
+"kind": "disc",
+"region": "column",
+"side": "midline",
+"note": "Thoracic vertebra: heart-shaped body with costal facets for the ribs and a long, downward-sloping spinous process.",
+"center": [
+-0.0006,
+1.0834,
+0.0852
+]
+},
+{
+"id": "FMA13892",
+"name": "Right internal oblique",
+"kind": "muscle",
+"region": "abdomen",
+"side": "right",
+"note": "Layer of the anterolateral abdominal wall; flexes and rotates the trunk and raises intra-abdominal pressure.",
+"center": [
+-0.0636,
+0.9985,
+0.1313
+]
+},
+{
+"id": "FMA13893",
+"name": "Left internal oblique",
+"kind": "muscle",
+"region": "abdomen",
+"side": "left",
+"note": "Layer of the anterolateral abdominal wall; flexes and rotates the trunk and raises intra-abdominal pressure.",
+"center": [
+0.0624,
+0.9985,
+0.1314
+]
+},
+{
+"id": "FMA13896",
+"name": "Intervertebral disk of third cervical vertebra",
+"kind": "disc",
+"region": "column",
+"side": "midline",
+"note": "Cervical vertebra: small body, bifid spinous process and foramina transversaria that carry the vertebral arteries.",
+"center": [
+-0.0008,
+1.4421,
+0.0901
+]
+},
+{
+"id": "FMA13897",
+"name": "Intervertebral disk of fourth cervical vertebra",
+"kind": "disc",
+"region": "column",
+"side": "midline",
+"note": "Cervical vertebra: small body, bifid spinous process and foramina transversaria that carry the vertebral arteries.",
+"center": [
+-0.0008,
+1.426,
+0.0896
+]
+},
+{
+"id": "FMA13898",
+"name": "Intervertebral disk of fifth cervical vertebra",
+"kind": "disc",
+"region": "column",
+"side": "midline",
+"note": "Cervical vertebra: small body, bifid spinous process and foramina transversaria that carry the vertebral arteries.",
+"center": [
+-0.0019,
+1.4106,
+0.0877
+]
+},
+{
+"id": "FMA13899",
+"name": "Intervertebral disk of sixth cervical vertebra",
+"kind": "disc",
+"region": "column",
+"side": "midline",
+"note": "Cervical vertebra: small body, bifid spinous process and foramina transversaria that carry the vertebral arteries.",
+"center": [
+-0.0014,
+1.3965,
+0.0837
+]
+},
+{
+"id": "FMA13900",
+"name": "Intervertebral disk of seventh cervical vertebra",
+"kind": "disc",
+"region": "column",
+"side": "midline",
+"note": "Cervical vertebra: small body, bifid spinous process and foramina transversaria that carry the vertebral arteries.",
+"center": [
+-0.002,
+1.3832,
+0.079
+]
+},
+{
+"id": "FMA16033",
+"name": "Intervertebral disk of first lumbar vertebra",
+"kind": "disc",
+"region": "column",
+"side": "midline",
+"note": "Lumbar vertebra: large, kidney-shaped body built to carry body weight; the commonest level for disc herniation is L4\u2013L5 / L5\u2013S1.",
+"center": [
+-0.0006,
+1.0523,
+0.0933
+]
+},
+{
+"id": "FMA16034",
+"name": "Intervertebral disk of second lumbar vertebra",
+"kind": "disc",
+"region": "column",
+"side": "midline",
+"note": "Lumbar vertebra: large, kidney-shaped body built to carry body weight; the commonest level for disc herniation is L4\u2013L5 / L5\u2013S1.",
+"center": [
+-0.0003,
+1.0194,
+0.0973
+]
+},
+{
+"id": "FMA16035",
+"name": "Intervertebral disk of third lumbar vertebra",
+"kind": "disc",
+"region": "column",
+"side": "midline",
+"note": "Lumbar vertebra: large, kidney-shaped body built to carry body weight; the commonest level for disc herniation is L4\u2013L5 / L5\u2013S1.",
+"center": [
+-0.0005,
+0.9842,
+0.0976
+]
+},
+{
+"id": "FMA16036",
+"name": "Intervertebral disk of fourth lumbar vertebra",
+"kind": "disc",
+"region": "column",
+"side": "midline",
+"note": "Lumbar vertebra: large, kidney-shaped body built to carry body weight; the commonest level for disc herniation is L4\u2013L5 / L5\u2013S1.",
+"center": [
+-0.0001,
+0.9515,
+0.0926
+]
+},
+{
+"id": "FMA16037",
+"name": "Intervertebral disk of fifth lumbar vertebra",
+"kind": "disc",
+"region": "column",
+"side": "midline",
+"note": "Lumbar vertebra: large, kidney-shaped body built to carry body weight; the commonest level for disc herniation is L4\u2013L5 / L5\u2013S1.",
+"center": [
+0.0008,
+0.9184,
+0.0831
+]
+},
+{
+"id": "FMA16202",
+"name": "Sacrum",
+"kind": "bone",
+"region": "column",
+"side": "midline",
+"note": "Five fused vertebrae forming the back of the pelvis; articulates with the hip bones at the sacroiliac joints.",
+"center": [
+0.001,
+0.8635,
+0.0499
+]
+},
+{
+"id": "FMA16586",
+"name": "Right hip bone",
+"kind": "bone",
+"region": "pelvis",
+"side": "right",
+"note": "Ilium, ischium and pubis fused at the acetabulum, the socket of the hip joint.",
+"center": [
+-0.0674,
+0.8628,
+0.0829
+]
+},
+{
+"id": "FMA16587",
+"name": "Left hip bone",
+"kind": "bone",
+"region": "pelvis",
+"side": "left",
+"note": "Ilium, ischium and pubis fused at the acetabulum, the socket of the hip joint.",
+"center": [
+0.0681,
+0.8633,
+0.083
+]
+},
+{
+"id": "FMA21930",
+"name": "External anal sphincter",
+"kind": "muscle",
+"region": "pelvis",
+"side": "midline",
+"note": "Structure of the pelvis and hip.",
+"center": [
+-0.0007,
+0.7722,
+0.0431
+]
+},
+{
+"id": "FMA22322",
+"name": "Right iliacus",
+"kind": "muscle",
+"region": "abdomen",
+"side": "right",
+"note": "Iliopsoas: the strongest hip flexor; psoas arises directly from the lumbar vertebrae.",
+"center": [
+-0.0883,
+0.8462,
+0.1034
+]
+},
+{
+"id": "FMA22323",
+"name": "Left iliacus",
+"kind": "muscle",
+"region": "abdomen",
+"side": "left",
+"note": "Iliopsoas: the strongest hip flexor; psoas arises directly from the lumbar vertebrae.",
+"center": [
+0.087,
+0.8469,
+0.1035
+]
+},
+{
+"id": "FMA22324",
+"name": "Right obturator internus",
+"kind": "muscle",
+"region": "pelvis",
+"side": "right",
+"note": "Deep lateral rotator of the hip.",
+"center": [
+-0.0683,
+0.8083,
+0.0812
+]
+},
+{
+"id": "FMA22325",
+"name": "Left obturator internus",
+"kind": "muscle",
+"region": "pelvis",
+"side": "left",
+"note": "Deep lateral rotator of the hip.",
+"center": [
+0.0669,
+0.8083,
+0.0811
+]
+},
+{
+"id": "FMA22326",
+"name": "Right obturator externus",
+"kind": "muscle",
+"region": "pelvis",
+"side": "right",
+"note": "Deep lateral rotator of the hip.",
+"center": [
+-0.0721,
+0.7914,
+0.0952
+]
+},
+{
+"id": "FMA22327",
+"name": "Left obturator externus",
+"kind": "muscle",
+"region": "pelvis",
+"side": "left",
+"note": "Deep lateral rotator of the hip.",
+"center": [
+0.0708,
+0.7913,
+0.0953
+]
+},
+{
+"id": "FMA22328",
+"name": "Right gluteus maximus",
+"kind": "muscle",
+"region": "pelvis",
+"side": "right",
+"note": "Powerful hip extensor used when climbing or rising from sitting (inferior gluteal nerve).",
+"center": [
+-0.072,
+0.8043,
+0.0362
+]
+},
+{
+"id": "FMA22329",
+"name": "Left gluteus maximus",
+"kind": "muscle",
+"region": "pelvis",
+"side": "left",
+"note": "Powerful hip extensor used when climbing or rising from sitting (inferior gluteal nerve).",
+"center": [
+0.0706,
+0.8042,
+0.0364
+]
+},
+{
+"id": "FMA22330",
+"name": "Right gluteus medius",
+"kind": "muscle",
+"region": "pelvis",
+"side": "right",
+"note": "Hip abductors that keep the pelvis level when walking; weakness gives a Trendelenburg gait.",
+"center": [
+-0.1025,
+0.8716,
+0.0749
+]
+},
+{
+"id": "FMA22331",
+"name": "Left gluteus medius",
+"kind": "muscle",
+"region": "pelvis",
+"side": "left",
+"note": "Hip abductors that keep the pelvis level when walking; weakness gives a Trendelenburg gait.",
+"center": [
+0.1011,
+0.8718,
+0.0746
+]
+},
+{
+"id": "FMA22332",
+"name": "Right gluteus minimus",
+"kind": "muscle",
+"region": "pelvis",
+"side": "right",
+"note": "Hip abductors that keep the pelvis level when walking; weakness gives a Trendelenburg gait.",
+"center": [
+-0.106,
+0.8596,
+0.0891
+]
+},
+{
+"id": "FMA22333",
+"name": "Left gluteus minimus",
+"kind": "muscle",
+"region": "pelvis",
+"side": "left",
+"note": "Hip abductors that keep the pelvis level when walking; weakness gives a Trendelenburg gait.",
+"center": [
+0.1048,
+0.8595,
+0.089
+]
+},
+{
+"id": "FMA22334",
+"name": "Right gemellus superior",
+"kind": "muscle",
+"region": "pelvis",
+"side": "right",
+"note": "Deep lateral rotator of the hip.",
+"center": [
+-0.0825,
+0.8213,
+0.0676
+]
+},
+{
+"id": "FMA22335",
+"name": "Left gemellus superior",
+"kind": "muscle",
+"region": "pelvis",
+"side": "left",
+"note": "Deep lateral rotator of the hip.",
+"center": [
+0.0812,
+0.8213,
+0.0676
+]
+},
+{
+"id": "FMA22336",
+"name": "Right gemellus inferior",
+"kind": "muscle",
+"region": "pelvis",
+"side": "right",
+"note": "Deep lateral rotator of the hip.",
+"center": [
+-0.0882,
+0.8015,
+0.0628
+]
+},
+{
+"id": "FMA22337",
+"name": "Left gemellus inferior",
+"kind": "muscle",
+"region": "pelvis",
+"side": "left",
+"note": "Deep lateral rotator of the hip.",
+"center": [
+0.087,
+0.8016,
+0.0627
+]
+},
+{
+"id": "FMA22338",
+"name": "Right quadratus femoris",
+"kind": "muscle",
+"region": "pelvis",
+"side": "right",
+"note": "Deep lateral rotator of the hip.",
+"center": [
+-0.0859,
+0.7768,
+0.067
+]
+},
+{
+"id": "FMA22339",
+"name": "Left quadratus femoris",
+"kind": "muscle",
+"region": "pelvis",
+"side": "left",
+"note": "Deep lateral rotator of the hip.",
+"center": [
+0.0846,
+0.7768,
+0.0671
+]
+},
+{
+"id": "FMA22340",
+"name": "Right piriformis",
+"kind": "muscle",
+"region": "pelvis",
+"side": "right",
+"note": "Deep lateral rotator of the hip.",
+"center": [
+-0.0767,
+0.8465,
+0.0549
+]
+},
+{
+"id": "FMA22341",
+"name": "Left piriformis",
+"kind": "muscle",
+"region": "pelvis",
+"side": "left",
+"note": "Deep lateral rotator of the hip.",
+"center": [
+0.0755,
+0.8462,
+0.055
+]
+},
+{
+"id": "FMA22342",
+"name": "Right psoas major",
+"kind": "muscle",
+"region": "abdomen",
+"side": "right",
+"note": "Iliopsoas: the strongest hip flexor; psoas arises directly from the lumbar vertebrae.",
+"center": [
+-0.0573,
+0.9215,
+0.0961
+]
+},
+{
+"id": "FMA22343",
+"name": "Left psoas major",
+"kind": "muscle",
+"region": "abdomen",
+"side": "left",
+"note": "Iliopsoas: the strongest hip flexor; psoas arises directly from the lumbar vertebrae.",
+"center": [
+0.056,
+0.9219,
+0.096
+]
+},
+{
+"id": "FMA22344",
+"name": "Right transversus abdominis",
+"kind": "muscle",
+"region": "abdomen",
+"side": "right",
+"note": "Layer of the anterolateral abdominal wall; flexes and rotates the trunk and raises intra-abdominal pressure.",
+"center": [
+-0.0664,
+1.0047,
+0.1176
+]
+},
+{
+"id": "FMA22345",
+"name": "Left transversus abdominis",
+"kind": "muscle",
+"region": "abdomen",
+"side": "left",
+"note": "Layer of the anterolateral abdominal wall; flexes and rotates the trunk and raises intra-abdominal pressure.",
+"center": [
+0.0653,
+1.005,
+0.1176
+]
+},
+{
+"id": "FMA22346",
+"name": "Right pyramidalis",
+"kind": "muscle",
+"region": "abdomen",
+"side": "right",
+"note": "Muscle of the abdominal wall.",
+"center": [
+-0.0172,
+0.845,
+0.1573
+]
+},
+{
+"id": "FMA22347",
+"name": "Left pyramidalis",
+"kind": "muscle",
+"region": "abdomen",
+"side": "left",
+"note": "Muscle of the abdominal wall.",
+"center": [
+0.0159,
+0.845,
+0.1573
+]
+},
+{
+"id": "FMA22348",
+"name": "Right quadratus lumborum",
+"kind": "muscle",
+"region": "abdomen",
+"side": "right",
+"note": "Lateral flexor of the lumbar spine; fixes the 12th rib during inspiration.",
+"center": [
+-0.0425,
+0.9972,
+0.0484
+]
+},
+{
+"id": "FMA22349",
+"name": "Left quadratus lumborum",
+"kind": "muscle",
+"region": "abdomen",
+"side": "left",
+"note": "Lateral flexor of the lumbar spine; fixes the 12th rib during inspiration.",
+"center": [
+0.0106,
+0.9974,
+0.0484
+]
+},
+{
+"id": "FMA22354",
+"name": "Right sartorius",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Longest muscle in the body; flexes, abducts and laterally rotates the hip (the 'tailor's' position).",
+"center": [
+-0.0711,
+0.6149,
+0.1099
+]
+},
+{
+"id": "FMA22355",
+"name": "Left sartorius",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Longest muscle in the body; flexes, abducts and laterally rotates the hip (the 'tailor's' position).",
+"center": [
+0.0698,
+0.615,
+0.11
+]
+},
+{
+"id": "FMA22358",
+"name": "Right semitendinosus",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Hamstring: extends the hip and flexes the knee (sciatic nerve).",
+"center": [
+-0.0499,
+0.5503,
+0.0528
+]
+},
+{
+"id": "FMA22359",
+"name": "Left semitendinosus",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Hamstring: extends the hip and flexes the knee (sciatic nerve).",
+"center": [
+0.0483,
+0.5497,
+0.0529
+]
+},
+{
+"id": "FMA22425",
+"name": "Right tensor fasciae latae",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Tenses the iliotibial band and helps stabilise the hip and knee.",
+"center": [
+-0.1289,
+0.8426,
+0.1273
+]
+},
+{
+"id": "FMA22426",
+"name": "Left tensor fasciae latae",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Tenses the iliotibial band and helps stabilise the hip and knee.",
+"center": [
+0.1276,
+0.8426,
+0.1275
+]
+},
+{
+"id": "FMA22448",
+"name": "Right semimembranosus",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Hamstring: extends the hip and flexes the knee (sciatic nerve).",
+"center": [
+-0.0459,
+0.5614,
+0.0577
+]
+},
+{
+"id": "FMA22449",
+"name": "Left semimembranosus",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Hamstring: extends the hip and flexes the knee (sciatic nerve).",
+"center": [
+0.0447,
+0.562,
+0.0575
+]
+},
+{
+"id": "FMA22450",
+"name": "Right pectineus",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Medial thigh muscle that adducts the hip.",
+"center": [
+-0.056,
+0.7603,
+0.1228
+]
+},
+{
+"id": "FMA22451",
+"name": "Left pectineus",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Medial thigh muscle that adducts the hip.",
+"center": [
+0.0549,
+0.7603,
+0.1228
+]
+},
+{
+"id": "FMA22452",
+"name": "Right adductor brevis",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Medial thigh muscle that adducts the hip.",
+"center": [
+-0.0575,
+0.7163,
+0.1125
+]
+},
+{
+"id": "FMA22454",
+"name": "Left adductor brevis",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Medial thigh muscle that adducts the hip.",
+"center": [
+0.0564,
+0.7164,
+0.1124
+]
+},
+{
+"id": "FMA22456",
+"name": "Right adductor longus",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Medial thigh muscle that adducts the hip.",
+"center": [
+-0.0522,
+0.6734,
+0.1202
+]
+},
+{
+"id": "FMA22457",
+"name": "Left adductor longus",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Medial thigh muscle that adducts the hip.",
+"center": [
+0.051,
+0.6732,
+0.1201
+]
+},
+{
+"id": "FMA22459",
+"name": "Right adductor magnus",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Medial thigh muscle that adducts the hip.",
+"center": [
+-0.0601,
+0.6077,
+0.0887
+]
+},
+{
+"id": "FMA22460",
+"name": "Left adductor magnus",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Medial thigh muscle that adducts the hip.",
+"center": [
+0.0588,
+0.6081,
+0.0887
+]
+},
+{
+"id": "FMA22544",
+"name": "Right tibialis anterior",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Dorsiflexes and inverts the foot (deep fibular nerve); weakness causes foot drop.",
+"center": [
+-0.085,
+0.2058,
+0.0997
+]
+},
+{
+"id": "FMA22545",
+"name": "Left tibialis anterior",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Dorsiflexes and inverts the foot (deep fibular nerve); weakness causes foot drop.",
+"center": [
+0.0835,
+0.206,
+0.0975
+]
+},
+{
+"id": "FMA22546",
+"name": "Right extensor hallucis longus",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Muscle of the lower limb.",
+"center": [
+-0.088,
+0.1456,
+0.1264
+]
+},
+{
+"id": "FMA22547",
+"name": "Left extensor hallucis longus",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Muscle of the lower limb.",
+"center": [
+0.0867,
+0.1456,
+0.1262
+]
+},
+{
+"id": "FMA22548",
+"name": "Right extensor digitorum longus",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Muscle of the lower limb.",
+"center": [
+-0.1127,
+0.1953,
+0.1371
+]
+},
+{
+"id": "FMA22549",
+"name": "Left extensor digitorum longus",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Muscle of the lower limb.",
+"center": [
+0.1114,
+0.1952,
+0.1372
+]
+},
+{
+"id": "FMA22550",
+"name": "Right fibularis tertius",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Fibular (peroneal) muscle: everts the foot.",
+"center": [
+-0.1027,
+0.0777,
+0.0843
+]
+},
+{
+"id": "FMA22551",
+"name": "Left fibularis tertius",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Fibular (peroneal) muscle: everts the foot.",
+"center": [
+0.1014,
+0.0777,
+0.0842
+]
+},
+{
+"id": "FMA22552",
+"name": "Right fibularis longus",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Fibular (peroneal) muscle: everts the foot.",
+"center": [
+-0.103,
+0.1984,
+0.0795
+]
+},
+{
+"id": "FMA22553",
+"name": "Left fibularis longus",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Fibular (peroneal) muscle: everts the foot.",
+"center": [
+0.1018,
+0.1982,
+0.0794
+]
+},
+{
+"id": "FMA22554",
+"name": "Right fibularis brevis",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Fibular (peroneal) muscle: everts the foot.",
+"center": [
+-0.103,
+0.1421,
+0.0609
+]
+},
+{
+"id": "FMA22555",
+"name": "Left fibularis brevis",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Fibular (peroneal) muscle: everts the foot.",
+"center": [
+0.1017,
+0.1418,
+0.0607
+]
+},
+{
+"id": "FMA22558",
+"name": "Right soleus",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Calf muscle (triceps surae); plantarflexes the foot via the calcaneal (Achilles) tendon.",
+"center": [
+-0.0841,
+0.249,
+0.0482
+]
+},
+{
+"id": "FMA22559",
+"name": "Left soleus",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Calf muscle (triceps surae); plantarflexes the foot via the calcaneal (Achilles) tendon.",
+"center": [
+0.0829,
+0.2498,
+0.0482
+]
+},
+{
+"id": "FMA22560",
+"name": "Right plantaris",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Muscle of the lower limb.",
+"center": [
+-0.0753,
+0.2474,
+0.0539
+]
+},
+{
+"id": "FMA22561",
+"name": "Left plantaris",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Muscle of the lower limb.",
+"center": [
+0.0739,
+0.2474,
+0.0539
+]
+},
+{
+"id": "FMA22591",
+"name": "Right popliteus",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Muscle of the lower limb.",
+"center": [
+-0.0853,
+0.3762,
+0.055
+]
+},
+{
+"id": "FMA22592",
+"name": "Left popliteus",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Muscle of the lower limb.",
+"center": [
+0.0839,
+0.3766,
+0.0548
+]
+},
+{
+"id": "FMA22726",
+"name": "Right splenius cervicis",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Superficial deep-back muscle of the neck; extends and rotates the head and neck.",
+"center": [
+-0.0209,
+1.3563,
+0.0415
+]
+},
+{
+"id": "FMA22727",
+"name": "Left splenius cervicis",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Superficial deep-back muscle of the neck; extends and rotates the head and neck.",
+"center": [
+0.02,
+1.3564,
+0.0412
+]
+},
+{
+"id": "FMA22728",
+"name": "Right splenius capitis",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Superficial deep-back muscle of the neck; extends and rotates the head and neck.",
+"center": [
+-0.0297,
+1.4059,
+0.0387
+]
+},
+{
+"id": "FMA22729",
+"name": "Left splenius capitis",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Superficial deep-back muscle of the neck; extends and rotates the head and neck.",
+"center": [
+0.0289,
+1.4058,
+0.0387
+]
+},
+{
+"id": "FMA22740",
+"name": "Right iliocostalis lumborum",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Part of the erector spinae group: extends the vertebral column and bends it to the same side.",
+"center": [
+-0.0558,
+1.0318,
+0.0289
+]
+},
+{
+"id": "FMA22741",
+"name": "Left iliocostalis lumborum",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Part of the erector spinae group: extends the vertebral column and bends it to the same side.",
+"center": [
+0.0538,
+1.0307,
+0.0288
+]
+},
+{
+"id": "FMA22742",
+"name": "Right iliocostalis thoracis",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Part of the erector spinae group: extends the vertebral column and bends it to the same side.",
+"center": [
+-0.0648,
+1.228,
+0.0368
+]
+},
+{
+"id": "FMA22743",
+"name": "Left iliocostalis thoracis",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Part of the erector spinae group: extends the vertebral column and bends it to the same side.",
+"center": [
+0.0634,
+1.2279,
+0.0367
+]
+},
+{
+"id": "FMA22744",
+"name": "Right iliocostalis cervicis",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Part of the erector spinae group: extends the vertebral column and bends it to the same side.",
+"center": [
+-0.0489,
+1.3463,
+0.0461
+]
+},
+{
+"id": "FMA22745",
+"name": "Left iliocostalis cervicis",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Part of the erector spinae group: extends the vertebral column and bends it to the same side.",
+"center": [
+0.0479,
+1.3464,
+0.0461
+]
+},
+{
+"id": "FMA22751",
+"name": "Right longissimus thoracis",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Part of the erector spinae group: extends the vertebral column and bends it to the same side.",
+"center": [
+-0.0337,
+1.125,
+0.0353
+]
+},
+{
+"id": "FMA22753",
+"name": "Left longissimus thoracis",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Part of the erector spinae group: extends the vertebral column and bends it to the same side.",
+"center": [
+0.0329,
+1.1247,
+0.0352
+]
+},
+{
+"id": "FMA22754",
+"name": "Right longissimus capitis",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Part of the erector spinae group: extends the vertebral column and bends it to the same side.",
+"center": [
+-0.0421,
+1.4312,
+0.0579
+]
+},
+{
+"id": "FMA22756",
+"name": "Left longissimus capitis",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Part of the erector spinae group: extends the vertebral column and bends it to the same side.",
+"center": [
+0.0408,
+1.4295,
+0.0588
+]
+},
+{
+"id": "FMA22757",
+"name": "Right longissimus cervicis",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Part of the erector spinae group: extends the vertebral column and bends it to the same side.",
+"center": [
+-0.0322,
+1.3666,
+0.0478
+]
+},
+{
+"id": "FMA22758",
+"name": "Left longissimus cervicis",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Part of the erector spinae group: extends the vertebral column and bends it to the same side.",
+"center": [
+0.0318,
+1.3665,
+0.0477
+]
+},
+{
+"id": "FMA22779",
+"name": "Right spinalis thoracis",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Part of the erector spinae group: extends the vertebral column and bends it to the same side.",
+"center": [
+-0.0058,
+1.1708,
+0.0223
+]
+},
+{
+"id": "FMA22780",
+"name": "Left spinalis thoracis",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Part of the erector spinae group: extends the vertebral column and bends it to the same side.",
+"center": [
+0.0046,
+1.1716,
+0.0221
+]
+},
+{
+"id": "FMA22781",
+"name": "Right spinalis cervicis",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Part of the erector spinae group: extends the vertebral column and bends it to the same side.",
+"center": [
+-0.0058,
+1.4001,
+0.0341
+]
+},
+{
+"id": "FMA22782",
+"name": "Left spinalis cervicis",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Part of the erector spinae group: extends the vertebral column and bends it to the same side.",
+"center": [
+0.0038,
+1.4007,
+0.0338
+]
+},
+{
+"id": "FMA22872",
+"name": "Right semispinalis thoracis",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Part of the erector spinae group: extends the vertebral column and bends it to the same side.",
+"center": [
+-0.0166,
+1.236,
+0.0217
+]
+},
+{
+"id": "FMA22873",
+"name": "Left semispinalis thoracis",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Part of the erector spinae group: extends the vertebral column and bends it to the same side.",
+"center": [
+0.0153,
+1.2377,
+0.0214
+]
+},
+{
+"id": "FMA22874",
+"name": "Right semispinalis cervicis",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Part of the erector spinae group: extends the vertebral column and bends it to the same side.",
+"center": [
+-0.0169,
+1.3736,
+0.0422
+]
+},
+{
+"id": "FMA22875",
+"name": "Left semispinalis cervicis",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Part of the erector spinae group: extends the vertebral column and bends it to the same side.",
+"center": [
+0.0154,
+1.3743,
+0.043
+]
+},
+{
+"id": "FMA22876",
+"name": "Right semispinalis capitis",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Transversospinalis group: short, deep muscles that stabilise individual spinal segments and rotate the spine.",
+"center": [
+-0.0234,
+1.4501,
+0.0475
+]
+},
+{
+"id": "FMA22877",
+"name": "Left semispinalis capitis",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Transversospinalis group: short, deep muscles that stabilise individual spinal segments and rotate the spine.",
+"center": [
+0.0221,
+1.45,
+0.0493
+]
+},
+{
+"id": "FMA22878",
+"name": "Right multifidus",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Transversospinalis group: short, deep muscles that stabilise individual spinal segments and rotate the spine.",
+"center": [
+-0.02,
+1.1512,
+0.0377
+]
+},
+{
+"id": "FMA22879",
+"name": "Left multifidus",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Transversospinalis group: short, deep muscles that stabilise individual spinal segments and rotate the spine.",
+"center": [
+0.019,
+1.1518,
+0.0375
+]
+},
+{
+"id": "FMA23083",
+"name": "Thoracic rotator",
+"kind": "muscle",
+"region": "back",
+"side": "midline",
+"note": "Transversospinalis group: short, deep muscles that stabilise individual spinal segments and rotate the spine.",
+"center": [
+-0.0006,
+1.2456,
+0.0337
+]
+},
+{
+"id": "FMA23089",
+"name": "Right lumbar rotator",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Transversospinalis group: short, deep muscles that stabilise individual spinal segments and rotate the spine.",
+"center": [
+-0.0246,
+1.0266,
+0.0513
+]
+},
+{
+"id": "FMA23090",
+"name": "Left lumbar rotator",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Transversospinalis group: short, deep muscles that stabilise individual spinal segments and rotate the spine.",
+"center": [
+0.0223,
+1.0274,
+0.0514
+]
+},
+{
+"id": "FMA230986",
+"name": "Middle phalanx of right little toe",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.1412,
+-0.0005,
+0.1789
+]
+},
+{
+"id": "FMA230988",
+"name": "Middle phalanx of left little toe",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.1399,
+-0.0005,
+0.1789
+]
+},
+{
+"id": "FMA23130",
+"name": "Right humerus",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Bone of the arm; the radial nerve runs in a groove along its shaft.",
+"center": [
+-0.1912,
+1.1931,
+0.0719
+]
+},
+{
+"id": "FMA23131",
+"name": "Left humerus",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Bone of the arm; the radial nerve runs in a groove along its shaft.",
+"center": [
+0.19,
+1.1932,
+0.0719
+]
+},
+{
+"id": "FMA23464",
+"name": "Right radius",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Forearm bone; radius and ulna rotate around each other during pronation and supination.",
+"center": [
+-0.2502,
+0.9308,
+0.0905
+]
+},
+{
+"id": "FMA23465",
+"name": "Left radius",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Forearm bone; radius and ulna rotate around each other during pronation and supination.",
+"center": [
+0.249,
+0.9307,
+0.0904
+]
+},
+{
+"id": "FMA23467",
+"name": "Right ulna",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Forearm bone; radius and ulna rotate around each other during pronation and supination.",
+"center": [
+-0.2226,
+0.9391,
+0.0803
+]
+},
+{
+"id": "FMA23468",
+"name": "Left ulna",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Forearm bone; radius and ulna rotate around each other during pronation and supination.",
+"center": [
+0.2214,
+0.9392,
+0.0804
+]
+},
+{
+"id": "FMA23725",
+"name": "Right trapezoid",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Carpal bone of the wrist. The scaphoid is the most frequently fractured carpal bone.",
+"center": [
+-0.2684,
+0.7993,
+0.1173
+]
+},
+{
+"id": "FMA23938",
+"name": "Middle phalanx of left index finger",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.301,
+0.6914,
+0.158
+]
+},
+{
+"id": "FMA23940",
+"name": "Middle phalanx of left middle finger",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.2727,
+0.6854,
+0.1656
+]
+},
+{
+"id": "FMA23942",
+"name": "Middle phalanx of left ring finger",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.2479,
+0.692,
+0.1648
+]
+},
+{
+"id": "FMA23944",
+"name": "Middle phalanx of left little finger",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.224,
+0.7076,
+0.1594
+]
+},
+{
+"id": "FMA23951",
+"name": "Distal phalanx of left thumb",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.3164,
+0.7411,
+0.1615
+]
+},
+{
+"id": "FMA23953",
+"name": "Distal phalanx of left index finger",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.3056,
+0.679,
+0.1745
+]
+},
+{
+"id": "FMA23955",
+"name": "Distal phalanx of left middle finger",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.2755,
+0.6701,
+0.1831
+]
+},
+{
+"id": "FMA23957",
+"name": "Distal phalanx of left ring finger",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.2488,
+0.6796,
+0.1827
+]
+},
+{
+"id": "FMA23959",
+"name": "Distal phalanx of left little finger",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.2224,
+0.6932,
+0.1716
+]
+},
+{
+"id": "FMA24435",
+"name": "Right scaphoid",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Carpal bone of the wrist. The scaphoid is the most frequently fractured carpal bone.",
+"center": [
+-0.2618,
+0.8143,
+0.1153
+]
+},
+{
+"id": "FMA24436",
+"name": "Left scaphoid",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Carpal bone of the wrist. The scaphoid is the most frequently fractured carpal bone.",
+"center": [
+0.2606,
+0.8143,
+0.1153
+]
+},
+{
+"id": "FMA24437",
+"name": "Right lunate",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Carpal bone of the wrist. The scaphoid is the most frequently fractured carpal bone.",
+"center": [
+-0.2452,
+0.814,
+0.1152
+]
+},
+{
+"id": "FMA24438",
+"name": "Left lunate",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Carpal bone of the wrist. The scaphoid is the most frequently fractured carpal bone.",
+"center": [
+0.2439,
+0.8139,
+0.1152
+]
+},
+{
+"id": "FMA24439",
+"name": "Right triquetral",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Carpal bone of the wrist. The scaphoid is the most frequently fractured carpal bone.",
+"center": [
+-0.2378,
+0.806,
+0.1184
+]
+},
+{
+"id": "FMA24440",
+"name": "Left triquetral",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Carpal bone of the wrist. The scaphoid is the most frequently fractured carpal bone.",
+"center": [
+0.2365,
+0.8061,
+0.1184
+]
+},
+{
+"id": "FMA24441",
+"name": "Right pisiform",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Carpal bone of the wrist. The scaphoid is the most frequently fractured carpal bone.",
+"center": [
+-0.2366,
+0.8058,
+0.1287
+]
+},
+{
+"id": "FMA24442",
+"name": "Left pisiform",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Carpal bone of the wrist. The scaphoid is the most frequently fractured carpal bone.",
+"center": [
+0.2353,
+0.8058,
+0.1286
+]
+},
+{
+"id": "FMA24443",
+"name": "Right trapezium",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Carpal bone of the wrist. The scaphoid is the most frequently fractured carpal bone.",
+"center": [
+-0.2739,
+0.8061,
+0.1224
+]
+},
+{
+"id": "FMA24444",
+"name": "Left trapezium",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Carpal bone of the wrist. The scaphoid is the most frequently fractured carpal bone.",
+"center": [
+0.2726,
+0.806,
+0.1225
+]
+},
+{
+"id": "FMA24445",
+"name": "Left trapezoid",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Carpal bone of the wrist. The scaphoid is the most frequently fractured carpal bone.",
+"center": [
+0.2671,
+0.7993,
+0.1173
+]
+},
+{
+"id": "FMA24446",
+"name": "Right capitate",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Carpal bone of the wrist. The scaphoid is the most frequently fractured carpal bone.",
+"center": [
+-0.257,
+0.8037,
+0.1153
+]
+},
+{
+"id": "FMA24447",
+"name": "Left capitate",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Carpal bone of the wrist. The scaphoid is the most frequently fractured carpal bone.",
+"center": [
+0.2557,
+0.8036,
+0.1153
+]
+},
+{
+"id": "FMA24448",
+"name": "Right hamate",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Carpal bone of the wrist. The scaphoid is the most frequently fractured carpal bone.",
+"center": [
+-0.2448,
+0.8012,
+0.1189
+]
+},
+{
+"id": "FMA24449",
+"name": "Left hamate",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Carpal bone of the wrist. The scaphoid is the most frequently fractured carpal bone.",
+"center": [
+0.2435,
+0.8012,
+0.1189
+]
+},
+{
+"id": "FMA24450",
+"name": "Proximal phalanx of right thumb",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.3093,
+0.7616,
+0.15
+]
+},
+{
+"id": "FMA24451",
+"name": "Proximal phalanx of right index finger",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.2925,
+0.7149,
+0.1419
+]
+},
+{
+"id": "FMA24452",
+"name": "Proximal phalanx of right middle finger",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.269,
+0.7149,
+0.146
+]
+},
+{
+"id": "FMA24453",
+"name": "Proximal phalanx of right ring finger",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.2478,
+0.7198,
+0.1451
+]
+},
+{
+"id": "FMA24454",
+"name": "Proximal phalanx of right little finger",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.23,
+0.73,
+0.1453
+]
+},
+{
+"id": "FMA24455",
+"name": "Middle phalanx of right index finger",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.3023,
+0.6914,
+0.1579
+]
+},
+{
+"id": "FMA24456",
+"name": "Middle phalanx of right middle finger",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.274,
+0.6854,
+0.1656
+]
+},
+{
+"id": "FMA24457",
+"name": "Middle phalanx of right ring finger",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.2493,
+0.692,
+0.1648
+]
+},
+{
+"id": "FMA24458",
+"name": "Middle phalanx of right little finger",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.2254,
+0.7076,
+0.1595
+]
+},
+{
+"id": "FMA24459",
+"name": "Distal phalanx of right thumb",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.3177,
+0.741,
+0.1615
+]
+},
+{
+"id": "FMA24460",
+"name": "Distal phalanx of right index finger",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.3069,
+0.679,
+0.1745
+]
+},
+{
+"id": "FMA24461",
+"name": "Distal phalanx of right middle finger",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.2768,
+0.67,
+0.1831
+]
+},
+{
+"id": "FMA24462",
+"name": "Distal phalanx of right ring finger",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.2502,
+0.6797,
+0.1829
+]
+},
+{
+"id": "FMA24463",
+"name": "Distal phalanx of right little finger",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.2237,
+0.6932,
+0.1716
+]
+},
+{
+"id": "FMA24464",
+"name": "Right first metacarpal bone",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.2916,
+0.7892,
+0.1348
+]
+},
+{
+"id": "FMA24465",
+"name": "Left first metacarpal bone",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.2903,
+0.7892,
+0.1349
+]
+},
+{
+"id": "FMA24466",
+"name": "Right second metacarpal bone",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.2779,
+0.7632,
+0.1262
+]
+},
+{
+"id": "FMA24467",
+"name": "Left second metacarpal bone",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.2766,
+0.7632,
+0.1262
+]
+},
+{
+"id": "FMA24468",
+"name": "Right third metacarpal bone",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.263,
+0.7632,
+0.1239
+]
+},
+{
+"id": "FMA24469",
+"name": "Left third metacarpal bone",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.2618,
+0.7632,
+0.1239
+]
+},
+{
+"id": "FMA24470",
+"name": "Right fourth metacarpal bone",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.2483,
+0.7654,
+0.1253
+]
+},
+{
+"id": "FMA24471",
+"name": "Left fourth metacarpal bone",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.247,
+0.7654,
+0.1253
+]
+},
+{
+"id": "FMA24472",
+"name": "Right fifth metacarpal bone",
+"kind": "bone",
+"region": "upper",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.2359,
+0.7698,
+0.1285
+]
+},
+{
+"id": "FMA24473",
+"name": "Left fifth metacarpal bone",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.2347,
+0.7698,
+0.1286
+]
+},
+{
+"id": "FMA24474",
+"name": "Right femur",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Longest and strongest bone in the body; its neck is a common fracture site in older adults.",
+"center": [
+-0.0892,
+0.6229,
+0.0782
+]
+},
+{
+"id": "FMA24475",
+"name": "Left femur",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Longest and strongest bone in the body; its neck is a common fracture site in older adults.",
+"center": [
+0.0878,
+0.6228,
+0.0782
+]
+},
+{
+"id": "FMA24477",
+"name": "Right tibia",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Main weight-bearing bone of the leg.",
+"center": [
+-0.077,
+0.2329,
+0.0699
+]
+},
+{
+"id": "FMA24478",
+"name": "Left tibia",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Main weight-bearing bone of the leg.",
+"center": [
+0.0757,
+0.2329,
+0.0698
+]
+},
+{
+"id": "FMA24480",
+"name": "Right fibula",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Slender lateral leg bone; mainly a site of muscle attachment and part of the ankle joint.",
+"center": [
+-0.1097,
+0.2159,
+0.056
+]
+},
+{
+"id": "FMA24481",
+"name": "Left fibula",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Slender lateral leg bone; mainly a site of muscle attachment and part of the ankle joint.",
+"center": [
+0.1084,
+0.2159,
+0.0559
+]
+},
+{
+"id": "FMA24482",
+"name": "Right talus",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Tarsal bone of the foot. The talus transmits body weight from the tibia to the foot.",
+"center": [
+-0.0767,
+0.0524,
+0.0624
+]
+},
+{
+"id": "FMA24483",
+"name": "Left talus",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Tarsal bone of the foot. The talus transmits body weight from the tibia to the foot.",
+"center": [
+0.0753,
+0.0525,
+0.0625
+]
+},
+{
+"id": "FMA24486",
+"name": "Right patella",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Largest sesamoid bone, embedded in the quadriceps tendon; improves the leverage of knee extension.",
+"center": [
+-0.0842,
+0.4169,
+0.105
+]
+},
+{
+"id": "FMA24487",
+"name": "Left patella",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Largest sesamoid bone, embedded in the quadriceps tendon; improves the leverage of knee extension.",
+"center": [
+0.0829,
+0.4169,
+0.105
+]
+},
+{
+"id": "FMA24497",
+"name": "Right calcaneus",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Tarsal bone of the foot. The talus transmits body weight from the tibia to the foot.",
+"center": [
+-0.0805,
+0.0226,
+0.0459
+]
+},
+{
+"id": "FMA24498",
+"name": "Left calcaneus",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Tarsal bone of the foot. The talus transmits body weight from the tibia to the foot.",
+"center": [
+0.0791,
+0.0226,
+0.0458
+]
+},
+{
+"id": "FMA24500",
+"name": "Navicular bone of right foot",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Tarsal bone of the foot. The talus transmits body weight from the tibia to the foot.",
+"center": [
+-0.075,
+0.0476,
+0.0949
+]
+},
+{
+"id": "FMA24501",
+"name": "Navicular bone of left foot",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Tarsal bone of the foot. The talus transmits body weight from the tibia to the foot.",
+"center": [
+0.0738,
+0.0476,
+0.0949
+]
+},
+{
+"id": "FMA24507",
+"name": "Right first metatarsal bone",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.0734,
+0.0227,
+0.1488
+]
+},
+{
+"id": "FMA24508",
+"name": "Left first metatarsal bone",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.0722,
+0.0226,
+0.1488
+]
+},
+{
+"id": "FMA24509",
+"name": "Right second metatarsal bone",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.091,
+0.0241,
+0.1462
+]
+},
+{
+"id": "FMA24510",
+"name": "Left second metatarsal bone",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.0897,
+0.0241,
+0.1463
+]
+},
+{
+"id": "FMA24511",
+"name": "Right third metatarsal bone",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.102,
+0.0213,
+0.1437
+]
+},
+{
+"id": "FMA24512",
+"name": "Left third metatarsal bone",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.1007,
+0.0213,
+0.1438
+]
+},
+{
+"id": "FMA24513",
+"name": "Right fourth metatarsal bone",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.1102,
+0.0168,
+0.1346
+]
+},
+{
+"id": "FMA24514",
+"name": "Left fourth metatarsal bone",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.1089,
+0.0168,
+0.1347
+]
+},
+{
+"id": "FMA24515",
+"name": "Right fifth metatarsal bone",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.1201,
+0.0116,
+0.12
+]
+},
+{
+"id": "FMA24516",
+"name": "Left fifth metatarsal bone",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.1189,
+0.0116,
+0.12
+]
+},
+{
+"id": "FMA24521",
+"name": "Right medial cuneiform bone",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Tarsal bone of the foot. The talus transmits body weight from the tibia to the foot.",
+"center": [
+-0.0727,
+0.0366,
+0.1129
+]
+},
+{
+"id": "FMA24522",
+"name": "Left medial cuneiform bone",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Tarsal bone of the foot. The talus transmits body weight from the tibia to the foot.",
+"center": [
+0.0714,
+0.0366,
+0.1129
+]
+},
+{
+"id": "FMA24523",
+"name": "Right intermediate cuneiform bone",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Tarsal bone of the foot. The talus transmits body weight from the tibia to the foot.",
+"center": [
+-0.0853,
+0.0436,
+0.1088
+]
+},
+{
+"id": "FMA24524",
+"name": "Left intermediate cuneiform bone",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Tarsal bone of the foot. The talus transmits body weight from the tibia to the foot.",
+"center": [
+0.084,
+0.0435,
+0.1088
+]
+},
+{
+"id": "FMA24525",
+"name": "Right lateral cuneiform bone",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Tarsal bone of the foot. The talus transmits body weight from the tibia to the foot.",
+"center": [
+-0.0948,
+0.0387,
+0.1046
+]
+},
+{
+"id": "FMA24526",
+"name": "Left lateral cuneiform bone",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Tarsal bone of the foot. The talus transmits body weight from the tibia to the foot.",
+"center": [
+0.0935,
+0.0387,
+0.1045
+]
+},
+{
+"id": "FMA24528",
+"name": "Right cuboid bone",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Tarsal bone of the foot. The talus transmits body weight from the tibia to the foot.",
+"center": [
+-0.097,
+0.0298,
+0.0915
+]
+},
+{
+"id": "FMA24529",
+"name": "Left cuboid bone",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Tarsal bone of the foot. The talus transmits body weight from the tibia to the foot.",
+"center": [
+0.0957,
+0.0298,
+0.0916
+]
+},
+{
+"id": "FMA25058",
+"name": "Intervertebral disk of axis",
+"kind": "disc",
+"region": "column",
+"side": "midline",
+"note": "C2. Its odontoid process (dens) projects up into the atlas and is the pivot for most head rotation.",
+"center": [
+-0.0005,
+1.457,
+0.0894
+]
+},
+{
+"id": "FMA32530",
+"name": "Right rectus capitis posterior major",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Suboccipital muscle: fine control of head extension and rotation; borders the suboccipital triangle.",
+"center": [
+-0.0179,
+1.4759,
+0.0505
+]
+},
+{
+"id": "FMA32531",
+"name": "Left rectus capitis posterior major",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Suboccipital muscle: fine control of head extension and rotation; borders the suboccipital triangle.",
+"center": [
+0.0166,
+1.476,
+0.0505
+]
+},
+{
+"id": "FMA32532",
+"name": "Right rectus capitis posterior minor",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Suboccipital muscle: fine control of head extension and rotation; borders the suboccipital triangle.",
+"center": [
+-0.0121,
+1.4892,
+0.0437
+]
+},
+{
+"id": "FMA32533",
+"name": "Left rectus capitis posterior minor",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Suboccipital muscle: fine control of head extension and rotation; borders the suboccipital triangle.",
+"center": [
+0.0108,
+1.4893,
+0.0437
+]
+},
+{
+"id": "FMA32534",
+"name": "Right obliquus capitis superior",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Suboccipital muscle: fine control of head extension and rotation; borders the suboccipital triangle.",
+"center": [
+-0.035,
+1.4902,
+0.0585
+]
+},
+{
+"id": "FMA32535",
+"name": "Left obliquus capitis superior",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Suboccipital muscle: fine control of head extension and rotation; borders the suboccipital triangle.",
+"center": [
+0.0337,
+1.4903,
+0.0585
+]
+},
+{
+"id": "FMA32536",
+"name": "Right obliquus capitis inferior",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Suboccipital muscle: fine control of head extension and rotation; borders the suboccipital triangle.",
+"center": [
+-0.0222,
+1.4647,
+0.066
+]
+},
+{
+"id": "FMA32537",
+"name": "Left obliquus capitis inferior",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Suboccipital muscle: fine control of head extension and rotation; borders the suboccipital triangle.",
+"center": [
+0.0209,
+1.4648,
+0.0661
+]
+},
+{
+"id": "FMA32540",
+"name": "Right levator scapulae",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Elevates the scapula and tilts its glenoid cavity downward.",
+"center": [
+-0.0547,
+1.4034,
+0.0471
+]
+},
+{
+"id": "FMA32541",
+"name": "Left levator scapulae",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Elevates the scapula and tilts its glenoid cavity downward.",
+"center": [
+0.0536,
+1.4017,
+0.047
+]
+},
+{
+"id": "FMA32544",
+"name": "Right supraspinatus",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Rotator cuff muscle (SITS) stabilising the humeral head in the glenoid.",
+"center": [
+-0.1287,
+1.3376,
+0.046
+]
+},
+{
+"id": "FMA32545",
+"name": "Left supraspinatus",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Rotator cuff muscle (SITS) stabilising the humeral head in the glenoid.",
+"center": [
+0.1275,
+1.3376,
+0.0461
+]
+},
+{
+"id": "FMA32547",
+"name": "Right infraspinatus muscle",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Rotator cuff muscle (SITS) stabilising the humeral head in the glenoid.",
+"center": [
+-0.1259,
+1.2871,
+0.0287
+]
+},
+{
+"id": "FMA32548",
+"name": "Left infraspinatus muscle",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Rotator cuff muscle (SITS) stabilising the humeral head in the glenoid.",
+"center": [
+0.1246,
+1.2871,
+0.0287
+]
+},
+{
+"id": "FMA32551",
+"name": "Right teres major",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Muscle of the upper limb.",
+"center": [
+-0.1265,
+1.2522,
+0.0325
+]
+},
+{
+"id": "FMA32552",
+"name": "Left teres major",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Muscle of the upper limb.",
+"center": [
+0.1252,
+1.2523,
+0.0325
+]
+},
+{
+"id": "FMA32553",
+"name": "Right teres minor",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Rotator cuff muscle (SITS) stabilising the humeral head in the glenoid.",
+"center": [
+-0.1451,
+1.2838,
+0.0404
+]
+},
+{
+"id": "FMA32554",
+"name": "Left teres minor",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Rotator cuff muscle (SITS) stabilising the humeral head in the glenoid.",
+"center": [
+0.1438,
+1.2839,
+0.0403
+]
+},
+{
+"id": "FMA32634",
+"name": "Proximal phalanx of right second toe",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.097,
+0.0057,
+0.1919
+]
+},
+{
+"id": "FMA32635",
+"name": "Proximal phalanx of left second toe",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.0957,
+0.0057,
+0.1919
+]
+},
+{
+"id": "FMA32636",
+"name": "Proximal phalanx of right third toe",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.1117,
+0.0046,
+0.1862
+]
+},
+{
+"id": "FMA32637",
+"name": "Proximal phalanx of left third toe",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.1103,
+0.0046,
+0.1862
+]
+},
+{
+"id": "FMA32638",
+"name": "Proximal phalanx of right fourth toe",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.1238,
+0.0033,
+0.1767
+]
+},
+{
+"id": "FMA32639",
+"name": "Proximal phalanx of left fourth toe",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.1225,
+0.0033,
+0.1767
+]
+},
+{
+"id": "FMA32640",
+"name": "Proximal phalanx of right little toe",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.1357,
+0.0015,
+0.1641
+]
+},
+{
+"id": "FMA32641",
+"name": "Proximal phalanx of left little toe",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.1344,
+0.0015,
+0.1641
+]
+},
+{
+"id": "FMA32642",
+"name": "Middle phalanx of right second toe",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.1023,
+0.0028,
+0.2119
+]
+},
+{
+"id": "FMA32643",
+"name": "Middle phalanx of left second toe",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.101,
+0.0028,
+0.2119
+]
+},
+{
+"id": "FMA32644",
+"name": "Middle phalanx of right third toe",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.1169,
+0.0015,
+0.2065
+]
+},
+{
+"id": "FMA32645",
+"name": "Middle phalanx of left third toe",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.1156,
+0.0015,
+0.2065
+]
+},
+{
+"id": "FMA32646",
+"name": "Middle phalanx of right fourth toe",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.1303,
+0.0005,
+0.194
+]
+},
+{
+"id": "FMA32647",
+"name": "Middle phalanx of left fourth toe",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.129,
+0.0005,
+0.194
+]
+},
+{
+"id": "FMA32650",
+"name": "Distal phalanx of right big toe",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.0821,
+0.0019,
+0.2152
+]
+},
+{
+"id": "FMA32651",
+"name": "Distal phalanx of left big toe",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.0807,
+0.0018,
+0.2152
+]
+},
+{
+"id": "FMA32652",
+"name": "Distal phalanx of right second toe",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.1049,
+-0.0003,
+0.2242
+]
+},
+{
+"id": "FMA32653",
+"name": "Distal phalanx of left second toe",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.1036,
+-0.0003,
+0.2242
+]
+},
+{
+"id": "FMA32654",
+"name": "Distal phalanx of right third toe",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.1196,
+-0.0009,
+0.2182
+]
+},
+{
+"id": "FMA32655",
+"name": "Distal phalanx of left third toe",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.1183,
+-0.0009,
+0.2182
+]
+},
+{
+"id": "FMA32656",
+"name": "Distal phalanx of right fourth toe",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.1325,
+-0.0006,
+0.204
+]
+},
+{
+"id": "FMA32657",
+"name": "Distal phalanx of left fourth toe",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.1312,
+-0.0006,
+0.204
+]
+},
+{
+"id": "FMA32658",
+"name": "Distal phalanx of right little toe",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.1425,
+-0.0014,
+0.1861
+]
+},
+{
+"id": "FMA32659",
+"name": "Distal phalanx of left little toe",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.1412,
+-0.0014,
+0.186
+]
+},
+{
+"id": "FMA33581",
+"name": "Ascending part of right trapezius",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Large superficial back muscle (accessory nerve, CN XI); elevates, retracts and rotates the scapula.",
+"center": [
+-0.0666,
+1.2137,
+0.0017
+]
+},
+{
+"id": "FMA33583",
+"name": "Ascending part of left trapezius",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Large superficial back muscle (accessory nerve, CN XI); elevates, retracts and rotates the scapula.",
+"center": [
+0.0667,
+1.2137,
+0.0017
+]
+},
+{
+"id": "FMA33584",
+"name": "Transverse part of right trapezius",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Large superficial back muscle (accessory nerve, CN XI); elevates, retracts and rotates the scapula.",
+"center": [
+-0.0791,
+1.3525,
+0.0278
+]
+},
+{
+"id": "FMA33585",
+"name": "Transverse part of left trapezius",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Large superficial back muscle (accessory nerve, CN XI); elevates, retracts and rotates the scapula.",
+"center": [
+0.0803,
+1.3524,
+0.0279
+]
+},
+{
+"id": "FMA33586",
+"name": "Descending part of right trapezius",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Large superficial back muscle (accessory nerve, CN XI); elevates, retracts and rotates the scapula.",
+"center": [
+-0.0618,
+1.4348,
+0.0535
+]
+},
+{
+"id": "FMA33587",
+"name": "Descending part of left trapezius",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Large superficial back muscle (accessory nerve, CN XI); elevates, retracts and rotates the scapula.",
+"center": [
+0.0629,
+1.4346,
+0.0537
+]
+},
+{
+"id": "FMA34680",
+"name": "Clavicular part of right deltoid",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Main abductor of the arm beyond the first 15\u00b0 (axillary nerve).",
+"center": [
+-0.1433,
+1.2906,
+0.0914
+]
+},
+{
+"id": "FMA34681",
+"name": "Clavicular part of left deltoid",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Main abductor of the arm beyond the first 15\u00b0 (axillary nerve).",
+"center": [
+0.1421,
+1.2908,
+0.0912
+]
+},
+{
+"id": "FMA34682",
+"name": "Acromial part of right deltoid",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Main abductor of the arm beyond the first 15\u00b0 (axillary nerve).",
+"center": [
+-0.1919,
+1.287,
+0.0678
+]
+},
+{
+"id": "FMA34683",
+"name": "Acromial part of left deltoid",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Main abductor of the arm beyond the first 15\u00b0 (axillary nerve).",
+"center": [
+0.1903,
+1.2868,
+0.0678
+]
+},
+{
+"id": "FMA34684",
+"name": "Spinal part of right deltoid",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Main abductor of the arm beyond the first 15\u00b0 (axillary nerve).",
+"center": [
+-0.1541,
+1.274,
+0.0369
+]
+},
+{
+"id": "FMA34685",
+"name": "Spinal part of left deltoid",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Main abductor of the arm beyond the first 15\u00b0 (axillary nerve).",
+"center": [
+0.1529,
+1.2737,
+0.0367
+]
+},
+{
+"id": "FMA34690",
+"name": "Clavicular part of right pectoralis major",
+"kind": "muscle",
+"region": "thorax",
+"side": "right",
+"note": "Adducts and medially rotates the arm; the clavicular head also flexes it.",
+"center": [
+-0.1103,
+1.3008,
+0.1137
+]
+},
+{
+"id": "FMA34691",
+"name": "Clavicular part of left pectoralis major",
+"kind": "muscle",
+"region": "thorax",
+"side": "left",
+"note": "Adducts and medially rotates the arm; the clavicular head also flexes it.",
+"center": [
+0.109,
+1.3003,
+0.1136
+]
+},
+{
+"id": "FMA37386",
+"name": "Right abductor pollicis brevis",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+-0.2836,
+0.7993,
+0.1342
+]
+},
+{
+"id": "FMA37387",
+"name": "Left abductor pollicis brevis",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+0.2824,
+0.7993,
+0.1342
+]
+},
+{
+"id": "FMA37390",
+"name": "Right opponens pollicis",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Muscle of the upper limb.",
+"center": [
+-0.2827,
+0.8002,
+0.1361
+]
+},
+{
+"id": "FMA37391",
+"name": "Left opponens pollicis",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Muscle of the upper limb.",
+"center": [
+0.2813,
+0.8002,
+0.136
+]
+},
+{
+"id": "FMA37396",
+"name": "Abductor digiti minimi of right hand",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Muscle of the upper limb.",
+"center": [
+-0.23,
+0.7723,
+0.1363
+]
+},
+{
+"id": "FMA37397",
+"name": "Abductor digiti minimi of left hand",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Muscle of the upper limb.",
+"center": [
+0.2288,
+0.7724,
+0.1362
+]
+},
+{
+"id": "FMA37398",
+"name": "Flexor digiti minimi brevis of right hand",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Muscle of the upper limb.",
+"center": [
+-0.2357,
+0.7722,
+0.1358
+]
+},
+{
+"id": "FMA37399",
+"name": "Flexor digiti minimi brevis of left hand",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Muscle of the upper limb.",
+"center": [
+0.2344,
+0.7725,
+0.1359
+]
+},
+{
+"id": "FMA37400",
+"name": "Opponens digiti minimi of right hand",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Muscle of the upper limb.",
+"center": [
+-0.2371,
+0.7774,
+0.1314
+]
+},
+{
+"id": "FMA37401",
+"name": "Opponens digiti minimi of left hand",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Muscle of the upper limb.",
+"center": [
+0.2359,
+0.7777,
+0.1315
+]
+},
+{
+"id": "FMA37459",
+"name": "Right abductor hallucis",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Muscle of the lower limb.",
+"center": [
+-0.0639,
+0.0137,
+0.1095
+]
+},
+{
+"id": "FMA37460",
+"name": "Left abductor hallucis",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Muscle of the lower limb.",
+"center": [
+0.0627,
+0.0137,
+0.1095
+]
+},
+{
+"id": "FMA37461",
+"name": "Right flexor digitorum brevis",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Muscle of the lower limb.",
+"center": [
+-0.1014,
+0.003,
+0.1228
+]
+},
+{
+"id": "FMA37462",
+"name": "Left flexor digitorum brevis",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Muscle of the lower limb.",
+"center": [
+0.1003,
+0.0031,
+0.1226
+]
+},
+{
+"id": "FMA37463",
+"name": "Abductor digiti minimi of right foot",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Muscle of the lower limb.",
+"center": [
+-0.1012,
+0.0047,
+0.093
+]
+},
+{
+"id": "FMA37464",
+"name": "Abductor digiti minimi of left foot",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Muscle of the lower limb.",
+"center": [
+0.1,
+0.0046,
+0.0932
+]
+},
+{
+"id": "FMA37465",
+"name": "Right flexor accessorius",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Muscle of the lower limb.",
+"center": [
+-0.0819,
+0.0119,
+0.0749
+]
+},
+{
+"id": "FMA37466",
+"name": "Left flexor accessorius",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Muscle of the lower limb.",
+"center": [
+0.0806,
+0.0119,
+0.0751
+]
+},
+{
+"id": "FMA37471",
+"name": "Flexor digiti minimi brevis of right foot",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Muscle of the lower limb.",
+"center": [
+-0.1187,
+0.0041,
+0.1276
+]
+},
+{
+"id": "FMA37472",
+"name": "Flexor digiti minimi brevis of left foot",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Muscle of the lower limb.",
+"center": [
+0.1174,
+0.0042,
+0.1276
+]
+},
+{
+"id": "FMA37483",
+"name": "Fourth lumbrical of right foot",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Muscle of the lower limb.",
+"center": [
+-0.1077,
+0.0056,
+0.1337
+]
+},
+{
+"id": "FMA37484",
+"name": "Fourth lumbrical of left foot",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Muscle of the lower limb.",
+"center": [
+0.1063,
+0.0057,
+0.1337
+]
+},
+{
+"id": "FMA37485",
+"name": "Third lumbrical of right foot",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Muscle of the lower limb.",
+"center": [
+-0.0982,
+0.0054,
+0.1395
+]
+},
+{
+"id": "FMA37486",
+"name": "Third lumbrical of left foot",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Muscle of the lower limb.",
+"center": [
+0.0969,
+0.0054,
+0.1395
+]
+},
+{
+"id": "FMA37665",
+"name": "Right coracobrachialis",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "The main flexor of the elbow, whatever the position of the forearm.",
+"center": [
+-0.1606,
+1.2572,
+0.08
+]
+},
+{
+"id": "FMA37666",
+"name": "Left coracobrachialis",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "The main flexor of the elbow, whatever the position of the forearm.",
+"center": [
+0.1594,
+1.2574,
+0.08
+]
+},
+{
+"id": "FMA37668",
+"name": "Right brachialis",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "The main flexor of the elbow, whatever the position of the forearm.",
+"center": [
+-0.2063,
+1.1179,
+0.07
+]
+},
+{
+"id": "FMA37669",
+"name": "Left brachialis",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "The main flexor of the elbow, whatever the position of the forearm.",
+"center": [
+0.205,
+1.1181,
+0.07
+]
+},
+{
+"id": "FMA37684",
+"name": "Short head of right biceps brachii",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Flexes the elbow and is the strongest supinator of the forearm.",
+"center": [
+-0.1718,
+1.2091,
+0.0891
+]
+},
+{
+"id": "FMA37685",
+"name": "Short head of left biceps brachii",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Flexes the elbow and is the strongest supinator of the forearm.",
+"center": [
+0.1723,
+1.2092,
+0.0889
+]
+},
+{
+"id": "FMA37686",
+"name": "Long head of right biceps brachii",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Flexes the elbow and is the strongest supinator of the forearm.",
+"center": [
+-0.1846,
+1.1773,
+0.0821
+]
+},
+{
+"id": "FMA37687",
+"name": "Long head of left biceps brachii",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Flexes the elbow and is the strongest supinator of the forearm.",
+"center": [
+0.1831,
+1.1775,
+0.0824
+]
+},
+{
+"id": "FMA37695",
+"name": "Medial head of right triceps brachii",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Main extensor of the elbow (radial nerve).",
+"center": [
+-0.1976,
+1.153,
+0.0552
+]
+},
+{
+"id": "FMA37696",
+"name": "Medial head of left triceps brachii",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Main extensor of the elbow (radial nerve).",
+"center": [
+0.1964,
+1.1531,
+0.0552
+]
+},
+{
+"id": "FMA37697",
+"name": "Lateral head of right triceps brachii",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Main extensor of the elbow (radial nerve).",
+"center": [
+-0.2022,
+1.1743,
+0.0409
+]
+},
+{
+"id": "FMA37698",
+"name": "Lateral head of left triceps brachii",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Main extensor of the elbow (radial nerve).",
+"center": [
+0.2009,
+1.1745,
+0.0408
+]
+},
+{
+"id": "FMA37699",
+"name": "Long head of right triceps brachii",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Main extensor of the elbow (radial nerve).",
+"center": [
+-0.1726,
+1.177,
+0.0381
+]
+},
+{
+"id": "FMA37700",
+"name": "Long head of left triceps brachii",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Main extensor of the elbow (radial nerve).",
+"center": [
+0.1713,
+1.1772,
+0.0379
+]
+},
+{
+"id": "FMA37705",
+"name": "Right anconeus",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Muscle of the upper limb.",
+"center": [
+-0.2185,
+1.0206,
+0.0506
+]
+},
+{
+"id": "FMA37706",
+"name": "Left anconeus",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Muscle of the upper limb.",
+"center": [
+0.2172,
+1.0208,
+0.0507
+]
+},
+{
+"id": "FMA37717",
+"name": "First lumbrical of right foot",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Muscle of the lower limb.",
+"center": [
+-0.0787,
+0.0091,
+0.138
+]
+},
+{
+"id": "FMA37718",
+"name": "First lumbrical of left foot",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Muscle of the lower limb.",
+"center": [
+0.0774,
+0.009,
+0.1381
+]
+},
+{
+"id": "FMA37719",
+"name": "Second lumbrical of right foot",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Muscle of the lower limb.",
+"center": [
+-0.0906,
+0.0061,
+0.1453
+]
+},
+{
+"id": "FMA37720",
+"name": "Second lumbrical of left foot",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Muscle of the lower limb.",
+"center": [
+0.0893,
+0.0061,
+0.1453
+]
+},
+{
+"id": "FMA37741",
+"name": "Third plantar interosseous of right foot",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Muscle of the lower limb.",
+"center": [
+-0.1184,
+0.0089,
+0.1359
+]
+},
+{
+"id": "FMA37742",
+"name": "Third plantar interosseous of left foot",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Muscle of the lower limb.",
+"center": [
+0.1171,
+0.0089,
+0.1359
+]
+},
+{
+"id": "FMA37743",
+"name": "Second plantar interosseous of right foot",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Muscle of the lower limb.",
+"center": [
+-0.1069,
+0.0142,
+0.146
+]
+},
+{
+"id": "FMA37744",
+"name": "Second plantar interosseous of left foot",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Muscle of the lower limb.",
+"center": [
+0.1055,
+0.0142,
+0.1459
+]
+},
+{
+"id": "FMA37745",
+"name": "First plantar interosseous of right foot",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Muscle of the lower limb.",
+"center": [
+-0.0986,
+0.0155,
+0.1524
+]
+},
+{
+"id": "FMA37746",
+"name": "First plantar interosseous of left foot",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Muscle of the lower limb.",
+"center": [
+0.0973,
+0.0155,
+0.1525
+]
+},
+{
+"id": "FMA38454",
+"name": "Right pronator quadratus",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Anterior forearm muscle: flexes the wrist or fingers, or pronates the forearm (mostly median nerve).",
+"center": [
+-0.2497,
+0.8556,
+0.1104
+]
+},
+{
+"id": "FMA38455",
+"name": "Left pronator quadratus",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Anterior forearm muscle: flexes the wrist or fingers, or pronates the forearm (mostly median nerve).",
+"center": [
+0.2485,
+0.8556,
+0.1105
+]
+},
+{
+"id": "FMA38460",
+"name": "Right flexor carpi radialis",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Anterior forearm muscle: flexes the wrist or fingers, or pronates the forearm (mostly median nerve).",
+"center": [
+-0.2288,
+0.9293,
+0.1001
+]
+},
+{
+"id": "FMA38461",
+"name": "Left flexor carpi radialis",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Anterior forearm muscle: flexes the wrist or fingers, or pronates the forearm (mostly median nerve).",
+"center": [
+0.2274,
+0.9296,
+0.1004
+]
+},
+{
+"id": "FMA38463",
+"name": "Right palmaris longus",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Anterior forearm muscle: flexes the wrist or fingers, or pronates the forearm (mostly median nerve).",
+"center": [
+-0.2353,
+0.9036,
+0.107
+]
+},
+{
+"id": "FMA38464",
+"name": "Left palmaris longus",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Anterior forearm muscle: flexes the wrist or fingers, or pronates the forearm (mostly median nerve).",
+"center": [
+0.2341,
+0.9039,
+0.1074
+]
+},
+{
+"id": "FMA38479",
+"name": "Right flexor digitorum profundus",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Anterior forearm muscle: flexes the wrist or fingers, or pronates the forearm (mostly median nerve).",
+"center": [
+-0.2559,
+0.8525,
+0.1242
+]
+},
+{
+"id": "FMA38480",
+"name": "Left flexor digitorum profundus",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Anterior forearm muscle: flexes the wrist or fingers, or pronates the forearm (mostly median nerve).",
+"center": [
+0.2546,
+0.8526,
+0.1239
+]
+},
+{
+"id": "FMA38482",
+"name": "Right flexor pollicis longus",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+-0.2768,
+0.861,
+0.1231
+]
+},
+{
+"id": "FMA38484",
+"name": "Left flexor pollicis longus",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+0.2754,
+0.861,
+0.1229
+]
+},
+{
+"id": "FMA38486",
+"name": "Right brachioradialis",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Flexes the elbow, strongest with the forearm mid-way between pronation and supination.",
+"center": [
+-0.2451,
+0.9897,
+0.0854
+]
+},
+{
+"id": "FMA38487",
+"name": "Left brachioradialis",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Flexes the elbow, strongest with the forearm mid-way between pronation and supination.",
+"center": [
+0.2436,
+0.989,
+0.0855
+]
+},
+{
+"id": "FMA38495",
+"name": "Right extensor carpi radialis longus",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+-0.2496,
+0.9508,
+0.0832
+]
+},
+{
+"id": "FMA38496",
+"name": "Left extensor carpi radialis longus",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+0.2483,
+0.9515,
+0.0833
+]
+},
+{
+"id": "FMA38498",
+"name": "Right extensor carpi radialis brevis",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+-0.2513,
+0.9374,
+0.079
+]
+},
+{
+"id": "FMA38499",
+"name": "Left extensor carpi radialis brevis",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+0.2499,
+0.9376,
+0.0791
+]
+},
+{
+"id": "FMA38501",
+"name": "Right extensor digitorum",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+-0.2644,
+0.8791,
+0.1001
+]
+},
+{
+"id": "FMA38502",
+"name": "Left extensor digitorum",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+0.2631,
+0.8792,
+0.1001
+]
+},
+{
+"id": "FMA38504",
+"name": "Right extensor digiti minimi",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+-0.2358,
+0.8972,
+0.0947
+]
+},
+{
+"id": "FMA38505",
+"name": "Left extensor digiti minimi",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+0.2345,
+0.8975,
+0.0948
+]
+},
+{
+"id": "FMA38513",
+"name": "Right supinator",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+-0.2389,
+1.0049,
+0.0697
+]
+},
+{
+"id": "FMA38514",
+"name": "Left supinator",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+0.2375,
+1.0048,
+0.0697
+]
+},
+{
+"id": "FMA38516",
+"name": "Right abductor pollicis longus",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+-0.2593,
+0.89,
+0.097
+]
+},
+{
+"id": "FMA38517",
+"name": "Left abductor pollicis longus",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+0.2577,
+0.8901,
+0.0969
+]
+},
+{
+"id": "FMA38519",
+"name": "Right extensor pollicis brevis",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+-0.2737,
+0.8366,
+0.1157
+]
+},
+{
+"id": "FMA38520",
+"name": "Left extensor pollicis brevis",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+0.2725,
+0.8367,
+0.1156
+]
+},
+{
+"id": "FMA38522",
+"name": "Right extensor pollicis longus",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+-0.2726,
+0.8445,
+0.1158
+]
+},
+{
+"id": "FMA38523",
+"name": "Left extensor pollicis longus",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+0.2714,
+0.8444,
+0.1157
+]
+},
+{
+"id": "FMA38525",
+"name": "Right extensor indicis",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+-0.2692,
+0.7789,
+0.1306
+]
+},
+{
+"id": "FMA38526",
+"name": "Left extensor indicis",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+0.268,
+0.7788,
+0.1307
+]
+},
+{
+"id": "FMA38560",
+"name": "Humeral head of right pronator teres",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Anterior forearm muscle: flexes the wrist or fingers, or pronates the forearm (mostly median nerve).",
+"center": [
+-0.223,
+1.0027,
+0.0815
+]
+},
+{
+"id": "FMA38561",
+"name": "Humeral head of left pronator teres",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Anterior forearm muscle: flexes the wrist or fingers, or pronates the forearm (mostly median nerve).",
+"center": [
+0.2217,
+1.0029,
+0.0815
+]
+},
+{
+"id": "FMA38562",
+"name": "Ulnar head of right pronator teres",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Anterior forearm muscle: flexes the wrist or fingers, or pronates the forearm (mostly median nerve).",
+"center": [
+-0.2308,
+0.9871,
+0.0826
+]
+},
+{
+"id": "FMA38563",
+"name": "Ulnar head of left pronator teres",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Anterior forearm muscle: flexes the wrist or fingers, or pronates the forearm (mostly median nerve).",
+"center": [
+0.2296,
+0.9868,
+0.0826
+]
+},
+{
+"id": "FMA38617",
+"name": "Humeral head of right flexor carpi ulnaris",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Anterior forearm muscle: flexes the wrist or fingers, or pronates the forearm (mostly median nerve).",
+"center": [
+-0.2128,
+0.9252,
+0.0951
+]
+},
+{
+"id": "FMA38618",
+"name": "Humeral head of left flexor carpi ulnaris",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Anterior forearm muscle: flexes the wrist or fingers, or pronates the forearm (mostly median nerve).",
+"center": [
+0.2115,
+0.9253,
+0.0952
+]
+},
+{
+"id": "FMA38619",
+"name": "Ulnar head of right flexor carpi ulnaris",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Anterior forearm muscle: flexes the wrist or fingers, or pronates the forearm (mostly median nerve).",
+"center": [
+-0.2099,
+0.9473,
+0.0779
+]
+},
+{
+"id": "FMA38620",
+"name": "Ulnar head of left flexor carpi ulnaris",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Anterior forearm muscle: flexes the wrist or fingers, or pronates the forearm (mostly median nerve).",
+"center": [
+0.2086,
+0.9473,
+0.0778
+]
+},
+{
+"id": "FMA38638",
+"name": "Humeroulnar head of right flexor digitorum superficialis",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Anterior forearm muscle: flexes the wrist or fingers, or pronates the forearm (mostly median nerve).",
+"center": [
+-0.2428,
+0.8746,
+0.1142
+]
+},
+{
+"id": "FMA38639",
+"name": "Humeroulnar head of left flexor digitorum superficialis",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Anterior forearm muscle: flexes the wrist or fingers, or pronates the forearm (mostly median nerve).",
+"center": [
+0.2414,
+0.8743,
+0.1143
+]
+},
+{
+"id": "FMA38640",
+"name": "Radial head of right flexor digitorum superficialis",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Anterior forearm muscle: flexes the wrist or fingers, or pronates the forearm (mostly median nerve).",
+"center": [
+-0.2405,
+0.9132,
+0.1037
+]
+},
+{
+"id": "FMA38641",
+"name": "Radial head of left flexor digitorum superficialis",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Anterior forearm muscle: flexes the wrist or fingers, or pronates the forearm (mostly median nerve).",
+"center": [
+0.2392,
+0.9132,
+0.1037
+]
+},
+{
+"id": "FMA38928",
+"name": "Right rectus femoris",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Quadriceps femoris: extends the knee (femoral nerve).",
+"center": [
+-0.1046,
+0.6095,
+0.1231
+]
+},
+{
+"id": "FMA38929",
+"name": "Left rectus femoris",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Quadriceps femoris: extends the knee (femoral nerve).",
+"center": [
+0.1033,
+0.6095,
+0.1229
+]
+},
+{
+"id": "FMA38930",
+"name": "Right vastus lateralis",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Quadriceps femoris: extends the knee (femoral nerve).",
+"center": [
+-0.1186,
+0.5794,
+0.1015
+]
+},
+{
+"id": "FMA38931",
+"name": "Left vastus lateralis",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Quadriceps femoris: extends the knee (femoral nerve).",
+"center": [
+0.1176,
+0.5793,
+0.1016
+]
+},
+{
+"id": "FMA38932",
+"name": "Right vastus medialis",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Quadriceps femoris: extends the knee (femoral nerve).",
+"center": [
+-0.0677,
+0.5567,
+0.112
+]
+},
+{
+"id": "FMA38933",
+"name": "Left vastus medialis",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Quadriceps femoris: extends the knee (femoral nerve).",
+"center": [
+0.066,
+0.5563,
+0.112
+]
+},
+{
+"id": "FMA38934",
+"name": "Right vastus intermedius",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Quadriceps femoris: extends the knee (femoral nerve).",
+"center": [
+-0.1019,
+0.5707,
+0.1117
+]
+},
+{
+"id": "FMA38935",
+"name": "Left vastus intermedius",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Quadriceps femoris: extends the knee (femoral nerve).",
+"center": [
+0.1006,
+0.5703,
+0.1118
+]
+},
+{
+"id": "FMA42398",
+"name": "Lumbricals of right hand",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Muscle of the upper limb.",
+"center": [
+-0.2627,
+0.7401,
+0.1385
+]
+},
+{
+"id": "FMA42399",
+"name": "Lumbricals of left hand",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Muscle of the upper limb.",
+"center": [
+0.2603,
+0.7401,
+0.1386
+]
+},
+{
+"id": "FMA42402",
+"name": "Palmar interossei of right hand",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Muscle of the upper limb.",
+"center": [
+-0.2585,
+0.7517,
+0.1317
+]
+},
+{
+"id": "FMA42403",
+"name": "Palmar interossei of left hand",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Muscle of the upper limb.",
+"center": [
+0.2572,
+0.7517,
+0.1318
+]
+},
+{
+"id": "FMA42404",
+"name": "Dorsal interossei of right hand",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Muscle of the upper limb.",
+"center": [
+-0.2668,
+0.7614,
+0.1284
+]
+},
+{
+"id": "FMA42405",
+"name": "Dorsal interossei of left hand",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Muscle of the upper limb.",
+"center": [
+0.2655,
+0.7614,
+0.1283
+]
+},
+{
+"id": "FMA43253",
+"name": "Proximal phalanx of right big toe",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+-0.0762,
+0.0064,
+0.1919
+]
+},
+{
+"id": "FMA43254",
+"name": "Proximal phalanx of left big toe",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.0749,
+0.0064,
+0.192
+]
+},
+{
+"id": "FMA43883",
+"name": "Right gracilis",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Medial thigh muscle that adducts the hip.",
+"center": [
+-0.0355,
+0.5592,
+0.0953
+]
+},
+{
+"id": "FMA43884",
+"name": "Left gracilis",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Medial thigh muscle that adducts the hip.",
+"center": [
+0.0345,
+0.5592,
+0.095
+]
+},
+{
+"id": "FMA43886",
+"name": "Right adductor minimus",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Medial thigh muscle that adducts the hip.",
+"center": [
+-0.0573,
+0.7395,
+0.1045
+]
+},
+{
+"id": "FMA43887",
+"name": "Left adductor minimus",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Medial thigh muscle that adducts the hip.",
+"center": [
+0.056,
+0.7396,
+0.1045
+]
+},
+{
+"id": "FMA45097",
+"name": "Sesamoid bone of right foot",
+"kind": "bone",
+"region": "lower",
+"side": "right",
+"note": "Muscle of the lower limb.",
+"center": [
+-0.0749,
+0.001,
+0.1661
+]
+},
+{
+"id": "FMA45098",
+"name": "Sesamoid bone of left foot",
+"kind": "bone",
+"region": "lower",
+"side": "left",
+"note": "Muscle of the lower limb.",
+"center": [
+0.0737,
+0.0009,
+0.1661
+]
+},
+{
+"id": "FMA45739",
+"name": "Right platysma",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Structure of the head and neck.",
+"center": [
+-0.0678,
+1.4107,
+0.1186
+]
+},
+{
+"id": "FMA45740",
+"name": "Left platysma",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Structure of the head and neck.",
+"center": [
+0.0676,
+1.4105,
+0.1188
+]
+},
+{
+"id": "FMA45826",
+"name": "Right stylohyoid",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Supra- or infrahyoid structure moving the hyoid bone and larynx during swallowing and speech.",
+"center": [
+-0.0254,
+1.4688,
+0.1112
+]
+},
+{
+"id": "FMA45827",
+"name": "Left stylohyoid",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Supra- or infrahyoid structure moving the hyoid bone and larynx during swallowing and speech.",
+"center": [
+0.0241,
+1.4686,
+0.1112
+]
+},
+{
+"id": "FMA45854",
+"name": "Right pubococcygeus",
+"kind": "muscle",
+"region": "pelvis",
+"side": "right",
+"note": "Pelvic floor (levator ani) muscle supporting the pelvic organs.",
+"center": [
+-0.0166,
+0.7987,
+0.0701
+]
+},
+{
+"id": "FMA45855",
+"name": "Left pubococcygeus",
+"kind": "muscle",
+"region": "pelvis",
+"side": "left",
+"note": "Pelvic floor (levator ani) muscle supporting the pelvic organs.",
+"center": [
+0.0153,
+0.7987,
+0.0702
+]
+},
+{
+"id": "FMA45856",
+"name": "Right puborectalis",
+"kind": "muscle",
+"region": "pelvis",
+"side": "right",
+"note": "Pelvic floor (levator ani) muscle supporting the pelvic organs.",
+"center": [
+-0.0153,
+0.7858,
+0.0769
+]
+},
+{
+"id": "FMA45857",
+"name": "Left puborectalis",
+"kind": "muscle",
+"region": "pelvis",
+"side": "left",
+"note": "Pelvic floor (levator ani) muscle supporting the pelvic organs.",
+"center": [
+0.0138,
+0.7858,
+0.0769
+]
+},
+{
+"id": "FMA45858",
+"name": "Right iliococcygeus",
+"kind": "muscle",
+"region": "pelvis",
+"side": "right",
+"note": "Pelvic floor (levator ani) muscle supporting the pelvic organs.",
+"center": [
+-0.0228,
+0.8055,
+0.0663
+]
+},
+{
+"id": "FMA45859",
+"name": "Left iliococcygeus",
+"kind": "muscle",
+"region": "pelvis",
+"side": "left",
+"note": "Pelvic floor (levator ani) muscle supporting the pelvic organs.",
+"center": [
+0.0215,
+0.8057,
+0.0661
+]
+},
+{
+"id": "FMA45874",
+"name": "Abdominal part of right pectoralis major",
+"kind": "muscle",
+"region": "thorax",
+"side": "right",
+"note": "Adducts and medially rotates the arm; the clavicular head also flexes it.",
+"center": [
+-0.1166,
+1.2071,
+0.1461
+]
+},
+{
+"id": "FMA45875",
+"name": "Abdominal part of left pectoralis major",
+"kind": "muscle",
+"region": "thorax",
+"side": "left",
+"note": "Adducts and medially rotates the arm; the clavicular head also flexes it.",
+"center": [
+0.1148,
+1.2072,
+0.1461
+]
+},
+{
+"id": "FMA45888",
+"name": "Long head of right biceps femoris",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Hamstring: extends the hip and flexes the knee (sciatic nerve).",
+"center": [
+-0.087,
+0.5748,
+0.0507
+]
+},
+{
+"id": "FMA45889",
+"name": "Long head of left biceps femoris",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Hamstring: extends the hip and flexes the knee (sciatic nerve).",
+"center": [
+0.0854,
+0.5755,
+0.0508
+]
+},
+{
+"id": "FMA45891",
+"name": "Short head of right biceps femoris",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Hamstring: extends the hip and flexes the knee (sciatic nerve).",
+"center": [
+-0.1023,
+0.523,
+0.0638
+]
+},
+{
+"id": "FMA45892",
+"name": "Short head of left biceps femoris",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Hamstring: extends the hip and flexes the knee (sciatic nerve).",
+"center": [
+0.1009,
+0.5229,
+0.0638
+]
+},
+{
+"id": "FMA45957",
+"name": "Medial head of right gastrocnemius",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Calf muscle (triceps surae); plantarflexes the foot via the calcaneal (Achilles) tendon.",
+"center": [
+-0.0591,
+0.3316,
+0.0386
+]
+},
+{
+"id": "FMA45958",
+"name": "Medial head of left gastrocnemius",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Calf muscle (triceps surae); plantarflexes the foot via the calcaneal (Achilles) tendon.",
+"center": [
+0.0576,
+0.3316,
+0.0387
+]
+},
+{
+"id": "FMA45960",
+"name": "Lateral head of right gastrocnemius",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Calf muscle (triceps surae); plantarflexes the foot via the calcaneal (Achilles) tendon.",
+"center": [
+-0.1049,
+0.3303,
+0.0324
+]
+},
+{
+"id": "FMA45961",
+"name": "Lateral head of left gastrocnemius",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Calf muscle (triceps surae); plantarflexes the foot via the calcaneal (Achilles) tendon.",
+"center": [
+0.1036,
+0.3303,
+0.0325
+]
+},
+{
+"id": "FMA45971",
+"name": "Medial head of right flexor hallucis brevis",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Muscle of the lower limb.",
+"center": [
+-0.0642,
+0.0164,
+0.1419
+]
+},
+{
+"id": "FMA45972",
+"name": "Medial head of left flexor hallucis brevis",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Muscle of the lower limb.",
+"center": [
+0.0629,
+0.0164,
+0.142
+]
+},
+{
+"id": "FMA45973",
+"name": "Lateral head of right flexor hallucis brevis",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Muscle of the lower limb.",
+"center": [
+-0.0688,
+0.0141,
+0.1437
+]
+},
+{
+"id": "FMA45974",
+"name": "Lateral head of left flexor hallucis brevis",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Muscle of the lower limb.",
+"center": [
+0.0675,
+0.014,
+0.1442
+]
+},
+{
+"id": "FMA46018",
+"name": "Oblique head of right adductor hallucis",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Layer of the anterolateral abdominal wall; flexes and rotates the trunk and raises intra-abdominal pressure.",
+"center": [
+-0.0884,
+0.0152,
+0.1313
+]
+},
+{
+"id": "FMA46019",
+"name": "Oblique head of left adductor hallucis",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Layer of the anterolateral abdominal wall; flexes and rotates the trunk and raises intra-abdominal pressure.",
+"center": [
+0.0869,
+0.015,
+0.1313
+]
+},
+{
+"id": "FMA46020",
+"name": "Transverse head of right adductor hallucis",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Medial thigh muscle that adducts the hip.",
+"center": [
+-0.0981,
+0.0044,
+0.1576
+]
+},
+{
+"id": "FMA46021",
+"name": "Transverse head of left adductor hallucis",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Medial thigh muscle that adducts the hip.",
+"center": [
+0.0967,
+0.0043,
+0.1576
+]
+},
+{
+"id": "FMA46110",
+"name": "Deep head of right flexor pollicis brevis",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+-0.2793,
+0.7906,
+0.1354
+]
+},
+{
+"id": "FMA46111",
+"name": "Deep head of left flexor pollicis brevis",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+0.2781,
+0.7906,
+0.1359
+]
+},
+{
+"id": "FMA46121",
+"name": "Oblique head of right adductor pollicis",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Layer of the anterolateral abdominal wall; flexes and rotates the trunk and raises intra-abdominal pressure.",
+"center": [
+-0.2785,
+0.7851,
+0.1314
+]
+},
+{
+"id": "FMA46122",
+"name": "Oblique head of left adductor pollicis",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Layer of the anterolateral abdominal wall; flexes and rotates the trunk and raises intra-abdominal pressure.",
+"center": [
+0.2772,
+0.7851,
+0.1315
+]
+},
+{
+"id": "FMA46123",
+"name": "Transverse head of right adductor pollicis",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Medial thigh muscle that adducts the hip.",
+"center": [
+-0.28,
+0.768,
+0.1317
+]
+},
+{
+"id": "FMA46124",
+"name": "Transverse head of left adductor pollicis",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Medial thigh muscle that adducts the hip.",
+"center": [
+0.2787,
+0.7681,
+0.1318
+]
+},
+{
+"id": "FMA46283",
+"name": "Superior oblique part of right longus colli",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Prevertebral neck muscle that flexes the head and neck.",
+"center": [
+-0.0148,
+1.4506,
+0.0938
+]
+},
+{
+"id": "FMA46284",
+"name": "Superior oblique part of left longus colli",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Prevertebral neck muscle that flexes the head and neck.",
+"center": [
+0.0133,
+1.4505,
+0.0937
+]
+},
+{
+"id": "FMA46285",
+"name": "Vertical intermediate part of right longus colli",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Prevertebral neck muscle that flexes the head and neck.",
+"center": [
+-0.0086,
+1.4166,
+0.0904
+]
+},
+{
+"id": "FMA46286",
+"name": "Vertical intermediate part of left longus colli",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Prevertebral neck muscle that flexes the head and neck.",
+"center": [
+0.0072,
+1.4166,
+0.0904
+]
+},
+{
+"id": "FMA46287",
+"name": "Inferior oblique part of right longus colli",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Prevertebral neck muscle that flexes the head and neck.",
+"center": [
+-0.0145,
+1.3671,
+0.0804
+]
+},
+{
+"id": "FMA46288",
+"name": "Inferior oblique part of left longus colli",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Prevertebral neck muscle that flexes the head and neck.",
+"center": [
+0.0132,
+1.3671,
+0.0804
+]
+},
+{
+"id": "FMA46304",
+"name": "Anterior belly of right digastric",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Supra- or infrahyoid structure moving the hyoid bone and larynx during swallowing and speech.",
+"center": [
+-0.0096,
+1.4417,
+0.1479
+]
+},
+{
+"id": "FMA46305",
+"name": "Anterior belly of left digastric",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Supra- or infrahyoid structure moving the hyoid bone and larynx during swallowing and speech.",
+"center": [
+0.0083,
+1.4416,
+0.1479
+]
+},
+{
+"id": "FMA46306",
+"name": "Posterior belly of right digastric",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Supra- or infrahyoid structure moving the hyoid bone and larynx during swallowing and speech.",
+"center": [
+-0.0349,
+1.4729,
+0.1033
+]
+},
+{
+"id": "FMA46307",
+"name": "Posterior belly of left digastric",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Supra- or infrahyoid structure moving the hyoid bone and larynx during swallowing and speech.",
+"center": [
+0.0335,
+1.4729,
+0.1033
+]
+},
+{
+"id": "FMA46309",
+"name": "Right longus capitis",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Prevertebral neck muscle that flexes the head and neck.",
+"center": [
+-0.0146,
+1.453,
+0.0958
+]
+},
+{
+"id": "FMA46310",
+"name": "Left longus capitis",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Prevertebral neck muscle that flexes the head and neck.",
+"center": [
+0.0133,
+1.4529,
+0.0958
+]
+},
+{
+"id": "FMA46313",
+"name": "Right rectus capitis anterior",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Prevertebral neck muscle that flexes the head and neck.",
+"center": [
+-0.0158,
+1.4932,
+0.0951
+]
+},
+{
+"id": "FMA46314",
+"name": "Left rectus capitis anterior",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Prevertebral neck muscle that flexes the head and neck.",
+"center": [
+0.0145,
+1.4932,
+0.0951
+]
+},
+{
+"id": "FMA46317",
+"name": "Right rectus capitis lateralis",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Prevertebral neck muscle that flexes the head and neck.",
+"center": [
+-0.0351,
+1.4891,
+0.0817
+]
+},
+{
+"id": "FMA46318",
+"name": "Left rectus capitis lateralis",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Prevertebral neck muscle that flexes the head and neck.",
+"center": [
+0.0338,
+1.4892,
+0.0817
+]
+},
+{
+"id": "FMA46321",
+"name": "Right mylohyoid",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Supra- or infrahyoid structure moving the hyoid bone and larynx during swallowing and speech.",
+"center": [
+-0.0137,
+1.4526,
+0.1471
+]
+},
+{
+"id": "FMA46322",
+"name": "Left mylohyoid",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Supra- or infrahyoid structure moving the hyoid bone and larynx during swallowing and speech.",
+"center": [
+0.0124,
+1.4526,
+0.1471
+]
+},
+{
+"id": "FMA46326",
+"name": "Right geniohyoid",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Supra- or infrahyoid structure moving the hyoid bone and larynx during swallowing and speech.",
+"center": [
+-0.0061,
+1.4448,
+0.1461
+]
+},
+{
+"id": "FMA46327",
+"name": "Left geniohyoid",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Supra- or infrahyoid structure moving the hyoid bone and larynx during swallowing and speech.",
+"center": [
+0.0048,
+1.4449,
+0.1461
+]
+},
+{
+"id": "FMA46443",
+"name": "Right coccygeus",
+"kind": "muscle",
+"region": "pelvis",
+"side": "right",
+"note": "Pelvic floor (levator ani) muscle supporting the pelvic organs.",
+"center": [
+-0.0244,
+0.8167,
+0.0369
+]
+},
+{
+"id": "FMA46444",
+"name": "Left coccygeus",
+"kind": "muscle",
+"region": "pelvis",
+"side": "left",
+"note": "Pelvic floor (levator ani) muscle supporting the pelvic organs.",
+"center": [
+0.0232,
+0.8166,
+0.0369
+]
+},
+{
+"id": "FMA46759",
+"name": "Right frontalis",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+-0.0289,
+1.5738,
+0.1617
+]
+},
+{
+"id": "FMA46760",
+"name": "Left frontalis",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+0.0276,
+1.5736,
+0.1617
+]
+},
+{
+"id": "FMA46761",
+"name": "Right occipitalis",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+-0.0376,
+1.538,
+0.0189
+]
+},
+{
+"id": "FMA46762",
+"name": "Left occipitalis",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+0.0362,
+1.5379,
+0.0191
+]
+},
+{
+"id": "FMA46763",
+"name": "Right temporoparietalis",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Structure of the head and neck.",
+"center": [
+-0.0601,
+1.5617,
+0.0848
+]
+},
+{
+"id": "FMA46764",
+"name": "Left temporoparietalis",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Structure of the head and neck.",
+"center": [
+0.0587,
+1.5618,
+0.0848
+]
+},
+{
+"id": "FMA46782",
+"name": "Orbital part of right orbicularis oculi",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+-0.0294,
+1.5276,
+0.1679
+]
+},
+{
+"id": "FMA46783",
+"name": "Orbital part of left orbicularis oculi",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+0.028,
+1.5276,
+0.168
+]
+},
+{
+"id": "FMA46785",
+"name": "Palpebral part of right orbicularis oculi",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+-0.0308,
+1.5287,
+0.1668
+]
+},
+{
+"id": "FMA46786",
+"name": "Palpebral part of left orbicularis oculi",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+0.0295,
+1.5287,
+0.1668
+]
+},
+{
+"id": "FMA46796",
+"name": "Right corrugator supercilii",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+-0.0202,
+1.5474,
+0.1758
+]
+},
+{
+"id": "FMA46797",
+"name": "Left corrugator supercilii",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+0.0189,
+1.5474,
+0.1758
+]
+},
+{
+"id": "FMA46803",
+"name": "Right levator labii superioris alaeque nasi",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+-0.0135,
+1.5092,
+0.1761
+]
+},
+{
+"id": "FMA46804",
+"name": "Left levator labii superioris alaeque nasi",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+0.0122,
+1.5092,
+0.1761
+]
+},
+{
+"id": "FMA46806",
+"name": "Right levator labii superioris",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+-0.0251,
+1.4991,
+0.1719
+]
+},
+{
+"id": "FMA46807",
+"name": "Left levator labii superioris",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+0.0238,
+1.4991,
+0.1719
+]
+},
+{
+"id": "FMA46812",
+"name": "Right zygomaticus major",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+-0.0401,
+1.4893,
+0.159
+]
+},
+{
+"id": "FMA46813",
+"name": "Left zygomaticus major",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+0.0387,
+1.4893,
+0.1592
+]
+},
+{
+"id": "FMA46814",
+"name": "Right zygomaticus minor",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+-0.0312,
+1.4995,
+0.1679
+]
+},
+{
+"id": "FMA46815",
+"name": "Left zygomaticus minor",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+0.0298,
+1.4995,
+0.1681
+]
+},
+{
+"id": "FMA46817",
+"name": "Right depressor labii inferioris",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+-0.0159,
+1.454,
+0.1675
+]
+},
+{
+"id": "FMA46818",
+"name": "Left depressor labii inferioris",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+0.0146,
+1.454,
+0.1676
+]
+},
+{
+"id": "FMA46823",
+"name": "Right levator anguli oris",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+-0.0205,
+1.4904,
+0.1711
+]
+},
+{
+"id": "FMA46824",
+"name": "Left levator anguli oris",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+0.0192,
+1.4902,
+0.1711
+]
+},
+{
+"id": "FMA46826",
+"name": "Right mentalis",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+-0.008,
+1.4446,
+0.1743
+]
+},
+{
+"id": "FMA46827",
+"name": "Left mentalis",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+0.0067,
+1.4446,
+0.1743
+]
+},
+{
+"id": "FMA46829",
+"name": "Right depressor anguli oris",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+-0.0238,
+1.4574,
+0.1586
+]
+},
+{
+"id": "FMA46830",
+"name": "Left depressor anguli oris",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+0.0226,
+1.4574,
+0.1587
+]
+},
+{
+"id": "FMA46835",
+"name": "Right buccinator",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+-0.0281,
+1.4712,
+0.1526
+]
+},
+{
+"id": "FMA46836",
+"name": "Left buccinator",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+0.0267,
+1.4712,
+0.1526
+]
+},
+{
+"id": "FMA46839",
+"name": "Right risorius",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+-0.0379,
+1.467,
+0.1537
+]
+},
+{
+"id": "FMA46840",
+"name": "Left risorius",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+0.0366,
+1.467,
+0.1537
+]
+},
+{
+"id": "FMA46841",
+"name": "Orbicularis oris",
+"kind": "muscle",
+"region": "head",
+"side": "midline",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+-0.0006,
+1.4696,
+0.1767
+]
+},
+{
+"id": "FMA49001",
+"name": "Superficial part of right masseter",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Muscle of mastication (mandibular nerve, CN V3).",
+"center": [
+-0.0474,
+1.484,
+0.1238
+]
+},
+{
+"id": "FMA49002",
+"name": "Superficial part of left masseter",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Muscle of mastication (mandibular nerve, CN V3).",
+"center": [
+0.0461,
+1.484,
+0.1239
+]
+},
+{
+"id": "FMA49004",
+"name": "Deep part of right masseter",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Muscle of mastication (mandibular nerve, CN V3).",
+"center": [
+-0.0484,
+1.4813,
+0.1334
+]
+},
+{
+"id": "FMA49005",
+"name": "Deep part of left masseter",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Muscle of mastication (mandibular nerve, CN V3).",
+"center": [
+0.0471,
+1.4813,
+0.1334
+]
+},
+{
+"id": "FMA49007",
+"name": "Right temporalis",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Muscle of mastication (mandibular nerve, CN V3).",
+"center": [
+-0.0562,
+1.54,
+0.1039
+]
+},
+{
+"id": "FMA49008",
+"name": "Left temporalis",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Muscle of mastication (mandibular nerve, CN V3).",
+"center": [
+0.0548,
+1.54,
+0.1044
+]
+},
+{
+"id": "FMA49012",
+"name": "Right medial pterygoid",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Muscle of mastication (mandibular nerve, CN V3).",
+"center": [
+-0.0256,
+1.4892,
+0.1236
+]
+},
+{
+"id": "FMA49013",
+"name": "Left medial pterygoid",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Muscle of mastication (mandibular nerve, CN V3).",
+"center": [
+0.0243,
+1.4892,
+0.1237
+]
+},
+{
+"id": "FMA49022",
+"name": "Lower head of right lateral pterygoid",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Muscle of mastication (mandibular nerve, CN V3).",
+"center": [
+-0.0338,
+1.5036,
+0.1165
+]
+},
+{
+"id": "FMA49023",
+"name": "Lower head of left lateral pterygoid",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Muscle of mastication (mandibular nerve, CN V3).",
+"center": [
+0.0325,
+1.5036,
+0.1165
+]
+},
+{
+"id": "FMA49024",
+"name": "Upper head of right lateral pterygoid",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Muscle of mastication (mandibular nerve, CN V3).",
+"center": [
+-0.0319,
+1.5136,
+0.1184
+]
+},
+{
+"id": "FMA49025",
+"name": "Upper head of left lateral pterygoid",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Muscle of mastication (mandibular nerve, CN V3).",
+"center": [
+0.0306,
+1.5136,
+0.1184
+]
+},
+{
+"id": "FMA51142",
+"name": "Right extensor digitorum brevis",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Muscle of the lower limb.",
+"center": [
+-0.109,
+0.0299,
+0.137
+]
+},
+{
+"id": "FMA51143",
+"name": "Left extensor digitorum brevis",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Muscle of the lower limb.",
+"center": [
+0.1076,
+0.0301,
+0.1369
+]
+},
+{
+"id": "FMA51144",
+"name": "Right extensor hallucis brevis",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Muscle of the lower limb.",
+"center": [
+-0.0825,
+0.0363,
+0.1281
+]
+},
+{
+"id": "FMA51145",
+"name": "Left extensor hallucis brevis",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Muscle of the lower limb.",
+"center": [
+0.0812,
+0.0363,
+0.1282
+]
+},
+{
+"id": "FMA52734",
+"name": "Frontal bone",
+"kind": "bone",
+"region": "head",
+"side": "midline",
+"note": "Bone of the skull.",
+"center": [
+-0.0007,
+1.5805,
+0.1486
+]
+},
+{
+"id": "FMA52735",
+"name": "Occipital bone",
+"kind": "bone",
+"region": "head",
+"side": "midline",
+"note": "Bone of the skull.",
+"center": [
+-0.001,
+1.5391,
+0.0538
+]
+},
+{
+"id": "FMA52736",
+"name": "Sphenoid bone",
+"kind": "bone",
+"region": "head",
+"side": "midline",
+"note": "Bone of the skull.",
+"center": [
+-0.0006,
+1.523,
+0.126
+]
+},
+{
+"id": "FMA52738",
+"name": "Right temporal bone",
+"kind": "bone",
+"region": "head",
+"side": "right",
+"note": "Bone of the skull.",
+"center": [
+-0.0412,
+1.5227,
+0.0944
+]
+},
+{
+"id": "FMA52739",
+"name": "Left temporal bone",
+"kind": "bone",
+"region": "head",
+"side": "left",
+"note": "Bone of the skull.",
+"center": [
+0.0401,
+1.5226,
+0.0944
+]
+},
+{
+"id": "FMA52740",
+"name": "Ethmoid",
+"kind": "bone",
+"region": "head",
+"side": "midline",
+"note": "Bone of the skull.",
+"center": [
+-0.0022,
+1.5239,
+0.151
+]
+},
+{
+"id": "FMA52748",
+"name": "Mandible",
+"kind": "bone",
+"region": "head",
+"side": "midline",
+"note": "The only movable bone of the skull; forms the temporomandibular joint.",
+"center": [
+-0.0006,
+1.4756,
+0.1392
+]
+},
+{
+"id": "FMA52749",
+"name": "Hyoid bone",
+"kind": "bone",
+"region": "head",
+"side": "midline",
+"note": "Supra- or infrahyoid structure moving the hyoid bone and larynx during swallowing and speech.",
+"center": [
+-0.0006,
+1.4405,
+0.1182
+]
+},
+{
+"id": "FMA52788",
+"name": "Right parietal bone",
+"kind": "bone",
+"region": "head",
+"side": "right",
+"note": "Bone of the skull.",
+"center": [
+-0.0343,
+1.5823,
+0.0682
+]
+},
+{
+"id": "FMA52789",
+"name": "Left parietal bone",
+"kind": "bone",
+"region": "head",
+"side": "left",
+"note": "Bone of the skull.",
+"center": [
+0.0321,
+1.5821,
+0.0697
+]
+},
+{
+"id": "FMA52892",
+"name": "Right zygomatic bone",
+"kind": "bone",
+"region": "head",
+"side": "right",
+"note": "Bone of the skull.",
+"center": [
+-0.0462,
+1.5178,
+0.1484
+]
+},
+{
+"id": "FMA52893",
+"name": "Left zygomatic bone",
+"kind": "bone",
+"region": "head",
+"side": "left",
+"note": "Bone of the skull.",
+"center": [
+0.0448,
+1.5178,
+0.1484
+]
+},
+{
+"id": "FMA53645",
+"name": "Right lacrimal bone",
+"kind": "bone",
+"region": "head",
+"side": "right",
+"note": "Bone of the skull.",
+"center": [
+-0.012,
+1.5223,
+0.1646
+]
+},
+{
+"id": "FMA53646",
+"name": "Left lacrimal bone",
+"kind": "bone",
+"region": "head",
+"side": "left",
+"note": "Bone of the skull.",
+"center": [
+0.0119,
+1.5213,
+0.1637
+]
+},
+{
+"id": "FMA53647",
+"name": "Right nasal bone",
+"kind": "bone",
+"region": "head",
+"side": "right",
+"note": "Bone of the skull.",
+"center": [
+-0.0046,
+1.5259,
+0.1849
+]
+},
+{
+"id": "FMA53648",
+"name": "Left nasal bone",
+"kind": "bone",
+"region": "head",
+"side": "left",
+"note": "Bone of the skull.",
+"center": [
+0.0022,
+1.5263,
+0.184
+]
+},
+{
+"id": "FMA53649",
+"name": "Right maxilla",
+"kind": "bone",
+"region": "head",
+"side": "right",
+"note": "Bone of the skull.",
+"center": [
+-0.0226,
+1.5084,
+0.1627
+]
+},
+{
+"id": "FMA53650",
+"name": "Left maxilla",
+"kind": "bone",
+"region": "head",
+"side": "left",
+"note": "Bone of the skull.",
+"center": [
+0.02,
+1.5084,
+0.161
+]
+},
+{
+"id": "FMA53655",
+"name": "Right palatine bone",
+"kind": "bone",
+"region": "head",
+"side": "right",
+"note": "Bone of the skull.",
+"center": [
+-0.0141,
+1.5012,
+0.1388
+]
+},
+{
+"id": "FMA53656",
+"name": "Left palatine bone",
+"kind": "bone",
+"region": "head",
+"side": "left",
+"note": "Bone of the skull.",
+"center": [
+0.0094,
+1.5001,
+0.1386
+]
+},
+{
+"id": "FMA54737",
+"name": "Right inferior nasal concha",
+"kind": "bone",
+"region": "head",
+"side": "right",
+"note": "Bone of the skull.",
+"center": [
+-0.0099,
+1.5007,
+0.1542
+]
+},
+{
+"id": "FMA54738",
+"name": "Left inferior nasal concha",
+"kind": "bone",
+"region": "head",
+"side": "left",
+"note": "Bone of the skull.",
+"center": [
+0.0076,
+1.5006,
+0.1569
+]
+},
+{
+"id": "FMA55606",
+"name": "Right nasalis",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+-0.0086,
+1.52,
+0.1842
+]
+},
+{
+"id": "FMA55607",
+"name": "Left nasalis",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+0.0073,
+1.52,
+0.1842
+]
+},
+{
+"id": "FMA55608",
+"name": "Right depressor septi nasi",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+-0.0088,
+1.4876,
+0.1806
+]
+},
+{
+"id": "FMA55609",
+"name": "Left depressor septi nasi",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+0.0075,
+1.4876,
+0.1806
+]
+},
+{
+"id": "FMA55610",
+"name": "Right procerus",
+"kind": "muscle",
+"region": "head",
+"side": "right",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+-0.0119,
+1.5479,
+0.1816
+]
+},
+{
+"id": "FMA55611",
+"name": "Left procerus",
+"kind": "muscle",
+"region": "head",
+"side": "left",
+"note": "Muscle of facial expression (facial nerve, CN VII).",
+"center": [
+0.0106,
+1.5479,
+0.1816
+]
+},
+{
+"id": "FMA65014",
+"name": "Right flexor hallucis longus",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Muscle of the lower limb.",
+"center": [
+-0.0845,
+0.1486,
+0.1221
+]
+},
+{
+"id": "FMA65015",
+"name": "Left flexor hallucis longus",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Muscle of the lower limb.",
+"center": [
+0.0831,
+0.1488,
+0.1221
+]
+},
+{
+"id": "FMA65016",
+"name": "Right flexor digitorum longus",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Muscle of the lower limb.",
+"center": [
+-0.0934,
+0.1606,
+0.1286
+]
+},
+{
+"id": "FMA65017",
+"name": "Left flexor digitorum longus",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Muscle of the lower limb.",
+"center": [
+0.0923,
+0.1606,
+0.1287
+]
+},
+{
+"id": "FMA65018",
+"name": "Right tibialis posterior",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Main inverter of the foot; supports the medial longitudinal arch.",
+"center": [
+-0.0765,
+0.1911,
+0.0806
+]
+},
+{
+"id": "FMA65019",
+"name": "Left tibialis posterior",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Main inverter of the foot; supports the medial longitudinal arch.",
+"center": [
+0.0754,
+0.1908,
+0.081
+]
+},
+{
+"id": "FMA65198",
+"name": "Superficial head of right flexor pollicis brevis",
+"kind": "muscle",
+"region": "upper",
+"side": "right",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+-0.2816,
+0.7921,
+0.1418
+]
+},
+{
+"id": "FMA65199",
+"name": "Superficial head of left flexor pollicis brevis",
+"kind": "muscle",
+"region": "upper",
+"side": "left",
+"note": "Posterior forearm muscle: extends the wrist or digits, or supinates (radial nerve).",
+"center": [
+0.2803,
+0.7921,
+0.1423
+]
+},
+{
+"id": "FMA65470",
+"name": "Proximal phalanx of left thumb",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.308,
+0.7616,
+0.15
+]
+},
+{
+"id": "FMA66791",
+"name": "Proximal phalanx of left little finger",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.2287,
+0.73,
+0.1453
+]
+},
+{
+"id": "FMA71307",
+"name": "Interspinales lumborum",
+"kind": "muscle",
+"region": "back",
+"side": "midline",
+"note": "Minor deep back muscles between adjacent spinous or transverse processes; mainly provide proprioceptive feedback.",
+"center": [
+-0.0007,
+1.0203,
+0.0308
+]
+},
+{
+"id": "FMA71308",
+"name": "Interspinales thoracis",
+"kind": "muscle",
+"region": "back",
+"side": "midline",
+"note": "Minor deep back muscles between adjacent spinous or transverse processes; mainly provide proprioceptive feedback.",
+"center": [
+-0.0012,
+1.3471,
+0.0117
+]
+},
+{
+"id": "FMA71309",
+"name": "Interspinales cervicis",
+"kind": "muscle",
+"region": "back",
+"side": "midline",
+"note": "Minor deep back muscles between adjacent spinous or transverse processes; mainly provide proprioceptive feedback.",
+"center": [
+-0.0007,
+1.4326,
+0.0432
+]
+},
+{
+"id": "FMA71442",
+"name": "Anterior cervical intertransversarii",
+"kind": "muscle",
+"region": "back",
+"side": "midline",
+"note": "Minor deep back muscles between adjacent spinous or transverse processes; mainly provide proprioceptive feedback.",
+"center": [
+-0.0011,
+1.4357,
+0.0849
+]
+},
+{
+"id": "FMA71443",
+"name": "Posterior cervical intertransversarii",
+"kind": "muscle",
+"region": "back",
+"side": "midline",
+"note": "Minor deep back muscles between adjacent spinous or transverse processes; mainly provide proprioceptive feedback.",
+"center": [
+-0.0009,
+1.4348,
+0.0806
+]
+},
+{
+"id": "FMA71444",
+"name": "Lateral lumbar intertransversarius muscles",
+"kind": "muscle",
+"region": "back",
+"side": "midline",
+"note": "Minor deep back muscles between adjacent spinous or transverse processes; mainly provide proprioceptive feedback.",
+"center": [
+-0.0015,
+1.0228,
+0.0586
+]
+},
+{
+"id": "FMA71908",
+"name": "Proximal phalanx of left middle finger",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.2677,
+0.7149,
+0.146
+]
+},
+{
+"id": "FMA71915",
+"name": "Proximal phalanx of left index finger",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.2912,
+0.7149,
+0.1418
+]
+},
+{
+"id": "FMA71916",
+"name": "Proximal phalanx of left ring finger",
+"kind": "bone",
+"region": "upper",
+"side": "left",
+"note": "Long bone of the hand or foot skeleton.",
+"center": [
+0.2465,
+0.7198,
+0.1451
+]
+},
+{
+"id": "FMA74075",
+"name": "Right levatores costarum longi",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Small muscles that elevate the ribs, assisting inspiration.",
+"center": [
+-0.0522,
+1.2359,
+0.0381
+]
+},
+{
+"id": "FMA74076",
+"name": "Left levatores costarum longi",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Small muscles that elevate the ribs, assisting inspiration.",
+"center": [
+0.0508,
+1.2358,
+0.0386
+]
+},
+{
+"id": "FMA74077",
+"name": "Right levatores costarum breves",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Small muscles that elevate the ribs, assisting inspiration.",
+"center": [
+-0.048,
+1.2373,
+0.0395
+]
+},
+{
+"id": "FMA74078",
+"name": "Left levatores costarum breves",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Small muscles that elevate the ribs, assisting inspiration.",
+"center": [
+0.0467,
+1.2376,
+0.0396
+]
+},
+{
+"id": "FMA74140",
+"name": "Dorsal interossei of right foot",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Muscle of the lower limb.",
+"center": [
+-0.099,
+0.0216,
+0.1493
+]
+},
+{
+"id": "FMA74141",
+"name": "Dorsal interossei of left foot",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Muscle of the lower limb.",
+"center": [
+0.0977,
+0.0215,
+0.1492
+]
+},
+{
+"id": "FMA7486",
+"name": "Manubrium",
+"kind": "bone",
+"region": "thorax",
+"side": "midline",
+"note": "Part of the sternum. The manubriosternal joint (sternal angle) marks the level of the 2nd rib, a key clinical landmark.",
+"center": [
+-0.0007,
+1.3201,
+0.1538
+]
+},
+{
+"id": "FMA7487",
+"name": "Body of sternum",
+"kind": "bone",
+"region": "thorax",
+"side": "midline",
+"note": "Part of the sternum. The manubriosternal joint (sternal angle) marks the level of the 2nd rib, a key clinical landmark.",
+"center": [
+-0.0006,
+1.2446,
+0.1856
+]
+},
+{
+"id": "FMA7488",
+"name": "Xiphoid process",
+"kind": "bone",
+"region": "thorax",
+"side": "midline",
+"note": "Part of the sternum. The manubriosternal joint (sternal angle) marks the level of the 2nd rib, a key clinical landmark.",
+"center": [
+-0.0007,
+1.18,
+0.1981
+]
+},
+{
+"id": "FMA76775",
+"name": "Medial lumbar intertransversarius muscles",
+"kind": "muscle",
+"region": "back",
+"side": "midline",
+"note": "Minor deep back muscles between adjacent spinous or transverse processes; mainly provide proprioceptive feedback.",
+"center": [
+-0.0017,
+1.0048,
+0.0725
+]
+},
+{
+"id": "FMA7857",
+"name": "Right first rib",
+"kind": "bone",
+"region": "thorax",
+"side": "right",
+"note": "Rib: ribs 1\u20137 are true ribs (joined to the sternum directly), 8\u201310 false ribs, 11\u201312 floating ribs.",
+"center": [
+-0.043,
+1.3589,
+0.0996
+]
+},
+{
+"id": "FMA7875",
+"name": "Right first costal cartilage",
+"kind": "cartilage",
+"region": "thorax",
+"side": "right",
+"note": "Hyaline cartilage joining a rib to the sternum; gives the thoracic cage its elasticity for breathing.",
+"center": [
+-0.0385,
+1.3309,
+0.1362
+]
+},
+{
+"id": "FMA7882",
+"name": "Right second rib",
+"kind": "bone",
+"region": "thorax",
+"side": "right",
+"note": "Rib: ribs 1\u20137 are true ribs (joined to the sternum directly), 8\u201310 false ribs, 11\u201312 floating ribs.",
+"center": [
+-0.0571,
+1.3335,
+0.1082
+]
+},
+{
+"id": "FMA7886",
+"name": "Right second costal cartilage",
+"kind": "cartilage",
+"region": "thorax",
+"side": "right",
+"note": "Hyaline cartilage joining a rib to the sternum; gives the thoracic cage its elasticity for breathing.",
+"center": [
+-0.029,
+1.2955,
+0.1652
+]
+},
+{
+"id": "FMA7909",
+"name": "Right third rib",
+"kind": "bone",
+"region": "thorax",
+"side": "right",
+"note": "Rib: ribs 1\u20137 are true ribs (joined to the sternum directly), 8\u201310 false ribs, 11\u201312 floating ribs.",
+"center": [
+-0.0634,
+1.3073,
+0.1046
+]
+},
+{
+"id": "FMA7913",
+"name": "Right third costal cartilage",
+"kind": "cartilage",
+"region": "thorax",
+"side": "right",
+"note": "Hyaline cartilage joining a rib to the sternum; gives the thoracic cage its elasticity for breathing.",
+"center": [
+-0.0336,
+1.2651,
+0.1753
+]
+},
+{
+"id": "FMA7957",
+"name": "Right fourth rib",
+"kind": "bone",
+"region": "thorax",
+"side": "right",
+"note": "Rib: ribs 1\u20137 are true ribs (joined to the sternum directly), 8\u201310 false ribs, 11\u201312 floating ribs.",
+"center": [
+-0.069,
+1.2806,
+0.1056
+]
+},
+{
+"id": "FMA7976",
+"name": "Right fourth costal cartilage",
+"kind": "cartilage",
+"region": "thorax",
+"side": "right",
+"note": "Hyaline cartilage joining a rib to the sternum; gives the thoracic cage its elasticity for breathing.",
+"center": [
+-0.0427,
+1.2374,
+0.1859
+]
+},
+{
+"id": "FMA7987",
+"name": "Left first rib",
+"kind": "bone",
+"region": "thorax",
+"side": "left",
+"note": "Rib: ribs 1\u20137 are true ribs (joined to the sternum directly), 8\u201310 false ribs, 11\u201312 floating ribs.",
+"center": [
+0.0402,
+1.359,
+0.0997
+]
+},
+{
+"id": "FMA79979",
+"name": "Sternocostal part of right pectoralis major",
+"kind": "muscle",
+"region": "thorax",
+"side": "right",
+"note": "Adducts and medially rotates the arm; the clavicular head also flexes it.",
+"center": [
+-0.0957,
+1.2493,
+0.1515
+]
+},
+{
+"id": "FMA79980",
+"name": "Sternocostal part of left pectoralis major",
+"kind": "muscle",
+"region": "thorax",
+"side": "left",
+"note": "Adducts and medially rotates the arm; the clavicular head also flexes it.",
+"center": [
+0.0945,
+1.2494,
+0.1515
+]
+},
+{
+"id": "FMA8005",
+"name": "Left first costal cartilage",
+"kind": "cartilage",
+"region": "thorax",
+"side": "left",
+"note": "Hyaline cartilage joining a rib to the sternum; gives the thoracic cage its elasticity for breathing.",
+"center": [
+0.037,
+1.3312,
+0.1364
+]
+},
+{
+"id": "FMA8012",
+"name": "Left second rib",
+"kind": "bone",
+"region": "thorax",
+"side": "left",
+"note": "Rib: ribs 1\u20137 are true ribs (joined to the sternum directly), 8\u201310 false ribs, 11\u201312 floating ribs.",
+"center": [
+0.0547,
+1.3343,
+0.108
+]
+},
+{
+"id": "FMA8031",
+"name": "Left second costal cartilage",
+"kind": "cartilage",
+"region": "thorax",
+"side": "left",
+"note": "Hyaline cartilage joining a rib to the sternum; gives the thoracic cage its elasticity for breathing.",
+"center": [
+0.0276,
+1.2956,
+0.1651
+]
+},
+{
+"id": "FMA8039",
+"name": "Left third rib",
+"kind": "bone",
+"region": "thorax",
+"side": "left",
+"note": "Rib: ribs 1\u20137 are true ribs (joined to the sternum directly), 8\u201310 false ribs, 11\u201312 floating ribs.",
+"center": [
+0.0611,
+1.3072,
+0.1045
+]
+},
+{
+"id": "FMA8058",
+"name": "Left third costal cartilage",
+"kind": "cartilage",
+"region": "thorax",
+"side": "left",
+"note": "Hyaline cartilage joining a rib to the sternum; gives the thoracic cage its elasticity for breathing.",
+"center": [
+0.0317,
+1.2652,
+0.1753
+]
+},
+{
+"id": "FMA8066",
+"name": "Right fifth rib",
+"kind": "bone",
+"region": "thorax",
+"side": "right",
+"note": "Rib: ribs 1\u20137 are true ribs (joined to the sternum directly), 8\u201310 false ribs, 11\u201312 floating ribs.",
+"center": [
+-0.0717,
+1.2499,
+0.1051
+]
+},
+{
+"id": "FMA8070",
+"name": "Right fifth costal cartilage",
+"kind": "cartilage",
+"region": "thorax",
+"side": "right",
+"note": "Hyaline cartilage joining a rib to the sternum; gives the thoracic cage its elasticity for breathing.",
+"center": [
+-0.0509,
+1.2072,
+0.1961
+]
+},
+{
+"id": "FMA8093",
+"name": "Left fifth rib",
+"kind": "bone",
+"region": "thorax",
+"side": "left",
+"note": "Rib: ribs 1\u20137 are true ribs (joined to the sternum directly), 8\u201310 false ribs, 11\u201312 floating ribs.",
+"center": [
+0.0695,
+1.2498,
+0.1051
+]
+},
+{
+"id": "FMA8112",
+"name": "Left fifth costal cartilage",
+"kind": "cartilage",
+"region": "thorax",
+"side": "left",
+"note": "Hyaline cartilage joining a rib to the sternum; gives the thoracic cage its elasticity for breathing.",
+"center": [
+0.0495,
+1.2072,
+0.1961
+]
+},
+{
+"id": "FMA8148",
+"name": "Left fourth rib",
+"kind": "bone",
+"region": "thorax",
+"side": "left",
+"note": "Rib: ribs 1\u20137 are true ribs (joined to the sternum directly), 8\u201310 false ribs, 11\u201312 floating ribs.",
+"center": [
+0.0667,
+1.2804,
+0.1056
+]
+},
+{
+"id": "FMA8167",
+"name": "Left fourth costal cartilage",
+"kind": "cartilage",
+"region": "thorax",
+"side": "left",
+"note": "Hyaline cartilage joining a rib to the sternum; gives the thoracic cage its elasticity for breathing.",
+"center": [
+0.0413,
+1.2374,
+0.1859
+]
+},
+{
+"id": "FMA8175",
+"name": "Right sixth rib",
+"kind": "bone",
+"region": "thorax",
+"side": "right",
+"note": "Rib: ribs 1\u20137 are true ribs (joined to the sternum directly), 8\u201310 false ribs, 11\u201312 floating ribs.",
+"center": [
+-0.0755,
+1.2215,
+0.0986
+]
+},
+{
+"id": "FMA81752",
+"name": "Right cervical rotator",
+"kind": "muscle",
+"region": "back",
+"side": "right",
+"note": "Transversospinalis group: short, deep muscles that stabilise individual spinal segments and rotate the spine.",
+"center": [
+-0.0143,
+1.4295,
+0.0638
+]
+},
+{
+"id": "FMA81753",
+"name": "Left cervical rotator",
+"kind": "muscle",
+"region": "back",
+"side": "left",
+"note": "Transversospinalis group: short, deep muscles that stabilise individual spinal segments and rotate the spine.",
+"center": [
+0.0131,
+1.4295,
+0.0637
+]
+},
+{
+"id": "FMA8194",
+"name": "Right sixth costal cartilage",
+"kind": "cartilage",
+"region": "thorax",
+"side": "right",
+"note": "Hyaline cartilage joining a rib to the sternum; gives the thoracic cage its elasticity for breathing.",
+"center": [
+-0.0546,
+1.1808,
+0.1962
+]
+},
+{
+"id": "FMA8202",
+"name": "Left sixth rib",
+"kind": "bone",
+"region": "thorax",
+"side": "left",
+"note": "Rib: ribs 1\u20137 are true ribs (joined to the sternum directly), 8\u201310 false ribs, 11\u201312 floating ribs.",
+"center": [
+0.0731,
+1.2214,
+0.0986
+]
+},
+{
+"id": "FMA8221",
+"name": "Left sixth costal cartilage",
+"kind": "cartilage",
+"region": "thorax",
+"side": "left",
+"note": "Hyaline cartilage joining a rib to the sternum; gives the thoracic cage its elasticity for breathing.",
+"center": [
+0.0532,
+1.1808,
+0.1963
+]
+},
+{
+"id": "FMA8229",
+"name": "Right seventh rib",
+"kind": "bone",
+"region": "thorax",
+"side": "right",
+"note": "Rib: ribs 1\u20137 are true ribs (joined to the sternum directly), 8\u201310 false ribs, 11\u201312 floating ribs.",
+"center": [
+-0.0772,
+1.191,
+0.0924
+]
+},
+{
+"id": "FMA8248",
+"name": "Right seventh costal cartilage",
+"kind": "cartilage",
+"region": "thorax",
+"side": "right",
+"note": "Hyaline cartilage joining a rib to the sternum; gives the thoracic cage its elasticity for breathing.",
+"center": [
+-0.0587,
+1.1563,
+0.1888
+]
+},
+{
+"id": "FMA8256",
+"name": "Left seventh rib",
+"kind": "bone",
+"region": "thorax",
+"side": "left",
+"note": "Rib: ribs 1\u20137 are true ribs (joined to the sternum directly), 8\u201310 false ribs, 11\u201312 floating ribs.",
+"center": [
+0.0749,
+1.1911,
+0.0923
+]
+},
+{
+"id": "FMA8275",
+"name": "Left seventh costal cartilage",
+"kind": "cartilage",
+"region": "thorax",
+"side": "left",
+"note": "Hyaline cartilage joining a rib to the sternum; gives the thoracic cage its elasticity for breathing.",
+"center": [
+0.0574,
+1.1562,
+0.1888
+]
+},
+{
+"id": "FMA8283",
+"name": "Right eighth rib",
+"kind": "bone",
+"region": "thorax",
+"side": "right",
+"note": "Rib: ribs 1\u20137 are true ribs (joined to the sternum directly), 8\u201310 false ribs, 11\u201312 floating ribs.",
+"center": [
+-0.0745,
+1.1595,
+0.0837
+]
+},
+{
+"id": "FMA8310",
+"name": "Left eighth rib",
+"kind": "bone",
+"region": "thorax",
+"side": "left",
+"note": "Rib: ribs 1\u20137 are true ribs (joined to the sternum directly), 8\u201310 false ribs, 11\u201312 floating ribs.",
+"center": [
+0.0723,
+1.1595,
+0.0837
+]
+},
+{
+"id": "FMA8364",
+"name": "Right ninth rib",
+"kind": "bone",
+"region": "thorax",
+"side": "right",
+"note": "Rib: ribs 1\u20137 are true ribs (joined to the sternum directly), 8\u201310 false ribs, 11\u201312 floating ribs.",
+"center": [
+-0.074,
+1.1308,
+0.0716
+]
+},
+{
+"id": "FMA8391",
+"name": "Left ninth rib",
+"kind": "bone",
+"region": "thorax",
+"side": "left",
+"note": "Rib: ribs 1\u20137 are true ribs (joined to the sternum directly), 8\u201310 false ribs, 11\u201312 floating ribs.",
+"center": [
+0.0717,
+1.1308,
+0.0716
+]
+},
+{
+"id": "FMA8445",
+"name": "Right tenth rib",
+"kind": "bone",
+"region": "thorax",
+"side": "right",
+"note": "Rib: ribs 1\u20137 are true ribs (joined to the sternum directly), 8\u201310 false ribs, 11\u201312 floating ribs.",
+"center": [
+-0.0732,
+1.1013,
+0.0683
+]
+},
+{
+"id": "FMA8472",
+"name": "Left tenth rib",
+"kind": "bone",
+"region": "thorax",
+"side": "left",
+"note": "Rib: ribs 1\u20137 are true ribs (joined to the sternum directly), 8\u201310 false ribs, 11\u201312 floating ribs.",
+"center": [
+0.0709,
+1.1013,
+0.0683
+]
+},
+{
+"id": "FMA8531",
+"name": "Right eleventh rib",
+"kind": "bone",
+"region": "thorax",
+"side": "right",
+"note": "Rib: ribs 1\u20137 are true ribs (joined to the sternum directly), 8\u201310 false ribs, 11\u201312 floating ribs.",
+"center": [
+-0.0682,
+1.0762,
+0.0613
+]
+},
+{
+"id": "FMA8532",
+"name": "Left eleventh rib",
+"kind": "bone",
+"region": "thorax",
+"side": "left",
+"note": "Rib: ribs 1\u20137 are true ribs (joined to the sternum directly), 8\u201310 false ribs, 11\u201312 floating ribs.",
+"center": [
+0.0659,
+1.0762,
+0.0614
+]
+},
+{
+"id": "FMA8533",
+"name": "Right twelfth rib",
+"kind": "bone",
+"region": "thorax",
+"side": "right",
+"note": "Rib: ribs 1\u20137 are true ribs (joined to the sternum directly), 8\u201310 false ribs, 11\u201312 floating ribs.",
+"center": [
+-0.0514,
+1.0572,
+0.0534
+]
+},
+{
+"id": "FMA8534",
+"name": "Left twelfth rib",
+"kind": "bone",
+"region": "thorax",
+"side": "left",
+"note": "Rib: ribs 1\u20137 are true ribs (joined to the sternum directly), 8\u201310 false ribs, 11\u201312 floating ribs.",
+"center": [
+0.05,
+1.0572,
+0.0534
+]
+},
+{
+"id": "FMA86034",
+"name": "Opponens digiti minimi of right foot",
+"kind": "muscle",
+"region": "lower",
+"side": "right",
+"note": "Muscle of the lower limb.",
+"center": [
+-0.1139,
+0.0075,
+0.1144
+]
+},
+{
+"id": "FMA86035",
+"name": "Opponens digiti minimi of left foot",
+"kind": "muscle",
+"region": "lower",
+"side": "left",
+"note": "Muscle of the lower limb.",
+"center": [
+0.1126,
+0.0074,
+0.1144
+]
+},
+{
+"id": "FMA9165",
+"name": "First thoracic vertebra",
+"kind": "bone",
+"region": "column",
+"side": "midline",
+"note": "Thoracic vertebra: heart-shaped body with costal facets for the ribs and a long, downward-sloping spinous process.",
+"center": [
+-0.0025,
+1.3791,
+0.0519
+]
+},
+{
+"id": "FMA9187",
+"name": "Second thoracic vertebra",
+"kind": "bone",
+"region": "column",
+"side": "midline",
+"note": "Thoracic vertebra: heart-shaped body with costal facets for the ribs and a long, downward-sloping spinous process.",
+"center": [
+-0.0019,
+1.3622,
+0.0467
+]
+},
+{
+"id": "FMA9209",
+"name": "Third thoracic vertebra",
+"kind": "bone",
+"region": "column",
+"side": "midline",
+"note": "Thoracic vertebra: heart-shaped body with costal facets for the ribs and a long, downward-sloping spinous process.",
+"center": [
+-0.002,
+1.3414,
+0.0384
+]
+},
+{
+"id": "FMA9248",
+"name": "Fourth thoracic vertebra",
+"kind": "bone",
+"region": "column",
+"side": "midline",
+"note": "Thoracic vertebra: heart-shaped body with costal facets for the ribs and a long, downward-sloping spinous process.",
+"center": [
+-0.0007,
+1.3197,
+0.035
+]
+},
+{
+"id": "FMA9710",
+"name": "Vomer",
+"kind": "bone",
+"region": "head",
+"side": "midline",
+"note": "Bone of the skull.",
+"center": [
+-0.0014,
+1.5067,
+0.1477
+]
+},
+{
+"id": "FMA9756",
+"name": "External intercostal muscle",
+"kind": "muscle",
+"region": "thorax",
+"side": "midline",
+"note": "Intercostal muscles fill the rib spaces and move the ribs during breathing.",
+"center": [
+-0.0007,
+1.2029,
+0.0971
+]
+},
+{
+"id": "FMA9757",
+"name": "Internal intercostal muscle",
+"kind": "muscle",
+"region": "thorax",
+"side": "midline",
+"note": "Intercostal muscles fill the rib spaces and move the ribs during breathing.",
+"center": [
+-0.0008,
+1.1894,
+0.1069
+]
+},
+{
+"id": "FMA9758",
+"name": "Innermost intercostal muscle",
+"kind": "muscle",
+"region": "thorax",
+"side": "midline",
+"note": "Intercostal muscles fill the rib spaces and move the ribs during breathing.",
+"center": [
+-0.0011,
+1.1934,
+0.1009
+]
+},
+{
+"id": "FMA9761",
+"name": "Right transversus thoracis",
+"kind": "muscle",
+"region": "thorax",
+"side": "right",
+"note": "Structure of the thoracic wall.",
+"center": [
+-0.0444,
+1.2287,
+0.175
+]
+},
+{
+"id": "FMA9762",
+"name": "Left transversus thoracis",
+"kind": "muscle",
+"region": "thorax",
+"side": "left",
+"note": "Structure of the thoracic wall.",
+"center": [
+0.0431,
+1.2289,
+0.1753
+]
+},
+{
+"id": "FMA9922",
+"name": "Fifth thoracic vertebra",
+"kind": "bone",
+"region": "column",
+"side": "midline",
+"note": "Thoracic vertebra: heart-shaped body with costal facets for the ribs and a long, downward-sloping spinous process.",
+"center": [
+-0.0025,
+1.2915,
+0.0337
+]
+},
+{
+"id": "FMA9945",
+"name": "Sixth thoracic vertebra",
+"kind": "bone",
+"region": "column",
+"side": "midline",
+"note": "Thoracic vertebra: heart-shaped body with costal facets for the ribs and a long, downward-sloping spinous process.",
+"center": [
+-0.0026,
+1.2599,
+0.0332
+]
+},
+{
+"id": "FMA9968",
+"name": "Seventh thoracic vertebra",
+"kind": "bone",
+"region": "column",
+"side": "midline",
+"note": "Thoracic vertebra: heart-shaped body with costal facets for the ribs and a long, downward-sloping spinous process.",
+"center": [
+-0.0019,
+1.2325,
+0.0349
+]
+},
+{
+"id": "FMA9991",
+"name": "Eighth thoracic vertebra",
+"kind": "bone",
+"region": "column",
+"side": "midline",
+"note": "Thoracic vertebra: heart-shaped body with costal facets for the ribs and a long, downward-sloping spinous process.",
+"center": [
+-0.001,
+1.2034,
+0.0365
+]
+}
+],
+"credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY-SA 2.1 Japan"
+}

@@ -1,0 +1,42 @@
+# Trains in ~20 min on a 2-core CPU; a few minutes on any GPU.
+experiment: synthetic_baseline
+data_dir: data/synthetic
+output_dir: runs/synthetic_baseline
+seed: 42
+spacing_mm: 2.0           # isotropic voxel size the model works at
+device: auto
+
+model:
+  base: 16          # channels at full resolution (16-32-64-128)
+  depth: 4
+  dropout: 0.1
+
+data:
+  patch_size: [64, 64, 64]
+  heatmap_sigma: 2.0      # voxels
+  fg_prob: 0.7
+  samples_per_volume: 8
+  augment: true
+
+train:
+  iterations: 500
+  batch_size: 2
+  lr: 2.0e-3
+  weight_decay: 1.0e-4
+  warmup: 25
+  num_workers: 0
+  val_every: 100
+
+loss:
+  w_dice: 1.0
+  w_ce: 1.0
+  w_heatmap: 10.0
+  fg_weight: 10.0
+
+inference:
+  overlap: 0.5
+  tta: true
+  threshold: 0.5
+  hm_threshold: 0.3
+  min_distance_mm: 10.0
+  match_dist_mm: 20.0

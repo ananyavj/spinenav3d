@@ -1,0 +1,45 @@
+# Real CT (VerSe'20) at 2 mm isotropic. Needs a GPU (>= 8 GB).
+# Tip: initialise from the synthetic checkpoint with --init runs/synthetic_baseline/best.pt
+experiment: verse_2mm
+data_dir: data/verse
+output_dir: runs/verse_2mm
+seed: 42
+spacing_mm: 2.0           # isotropic voxel size the model works at
+device: auto
+
+model:
+  base: 32
+  depth: 5
+  dropout: 0.1
+
+data:
+  patch_size: [96, 96, 96]
+  heatmap_sigma: 2.5
+  fg_prob: 0.7
+  samples_per_volume: 4
+  cache_size: 3          # volumes kept in RAM per worker (real CTs are large)
+  augment: true
+
+train:
+  iterations: 30000      # the Colab notebook overrides this (default 8000)
+  batch_size: 2
+  lr: 1.0e-3
+  weight_decay: 1.0e-4
+  warmup: 500
+  num_workers: 4
+  val_every: 1000
+  val_max_cases: 20      # full-volume validation on a subset to keep it fast
+
+loss:
+  w_dice: 1.0
+  w_ce: 1.0
+  w_heatmap: 10.0
+  fg_weight: 10.0
+
+inference:
+  overlap: 0.5
+  tta: true
+  threshold: 0.5
+  hm_threshold: 0.3
+  min_distance_mm: 15.0
+  match_dist_mm: 20.0

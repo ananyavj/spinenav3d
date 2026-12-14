@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install (CPU PyTorch)
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt ruff
+      - name: Lint
+        run: ruff check spinenav scripts tests --select E,F,W --ignore E501
+      - name: Unit tests
+        run: pytest -q
+      - name: End-to-end smoke test (data -> train -> evaluate -> predict)
+        run: |
+          python scripts/make_synthetic.py --out data/synthetic --n 6 --shape 64 64 64
+          sed -e 's/val_every: 100/val_every: 4/' configs/synthetic.yaml > /tmp/smoke.yaml
+          python scripts/train.py --config /tmp/smoke.yaml --iterations 4
+          python scripts/evaluate.py --ckpt runs/synthetic_baseline/best.pt --split test
+          python scripts/predict.py --ckpt runs/synthetic_baseline/best.pt --input data/synthetic/phantom_000.npz --out outputs/smoke --no-tta
