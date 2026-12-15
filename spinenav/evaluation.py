@@ -14,12 +14,13 @@ def evaluate_case(model, case: dict, cfg: dict, return_pred: bool = False) -> di
     prob, hm = predict_probabilities(model, case["image"], patch, inf["overlap"], inf["tta"])
     pp = postprocess(prob, hm, case["spacing"], inf["threshold"], inf["hm_threshold"], inf["min_distance_mm"])
     gt = case["label"] > 0
+    fast = cfg.get("_fast_val", False)  # training-time validation skips the slow surface metrics
     lm = match_landmarks(pp["landmarks"], case["centroids"], case["spacing"], inf["match_dist_mm"])
     row = {
         "case": case["case_id"],
         "dice": dice_score(pp["bone"], gt),
-        "hd95_mm": hd95(pp["bone"], gt, case["spacing"]),
-        "assd_mm": assd(pp["bone"], gt, case["spacing"]),
+        "hd95_mm": float("nan") if fast else hd95(pp["bone"], gt, case["spacing"]),
+        "assd_mm": float("nan") if fast else assd(pp["bone"], gt, case["spacing"]),
         "n_gt": int(len(case["centroids"])),
         "n_pred": int(len(pp["landmarks"])),
         "lm_precision": lm["precision"],

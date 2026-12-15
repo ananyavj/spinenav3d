@@ -4,6 +4,7 @@
     python scripts/train.py --config configs/verse.yaml --init runs/synthetic_baseline/best.pt
 """
 import argparse
+import copy
 import csv
 import json
 import math
@@ -34,6 +35,7 @@ def main():
     ap.add_argument("--config", required=True)
     ap.add_argument("--init", default=None, help="checkpoint to initialise weights from")
     ap.add_argument("--iterations", type=int, default=None, help="override train.iterations")
+    ap.add_argument("--fresh", action="store_true", help="ignore an existing last.pt instead of resuming")
     args = ap.parse_args()
 
     cfg = load_config(args.config)
@@ -75,10 +77,39 @@ def main():
     gen = torch.Generator().manual_seed(cfg["seed"])
 
     hist = {"iter": [], "loss": [], "val_iter": [], "val_dice": [], "val_err": [], "val_f1": []}
-    log = open(os.path.join(out, "log.csv"), "w", newline="")
+    best, it = -1.0, 0
+
+    def save_state(path, val=None):
+        """Full training state (model + optimiser + schedule), written atomically so a
+        disconnect mid-write can never leave a broken checkpoint."""
+        tmp = path + ".tmp"
+        torch.save({"model": model.state_dict(), "optimizer": opt.state_dict(), "scheduler": sched.state_dict(),
+                    "scaler": scaler.state_dict(), "config": cfg, "iteration": it, "best": best,
+                    "history": hist, "val": val}, tmp)
+        os.replace(tmp, path)
+
+    last_path = os.path.join(out, "last.pt")
+    if os.path.exists(last_path) and not args.fresh:       # resume an interrupted run automatically
+        ck = torch.load(last_path, map_location=dev, weights_only=False)
+        if "optimizer" in ck:
+            model.load_state_dict(ck["model"])
+            opt.load_state_dict(ck["optimizer"])
+            sched.load_state_dict(ck["scheduler"])
+            scaler.load_state_dict(ck["scaler"])
+            it, best, hist = ck["iteration"], ck.get("best", -1.0), ck.get("history", hist)
+            print(f"resuming from iteration {it} of {total}", flush=True)
+
+    # fast validation during training: no flip-TTA and no surface distances (full metrics at test time)
+    val_cfg = copy.deepcopy(cfg)
+    val_cfg["inference"]["tta"] = False
+    val_cfg["_fast_val"] = True
+    save_every = t.get("save_every", 250)
+
+    log = open(os.path.join(out, "log.csv"), "a" if it else "w", newline="")
     w = csv.writer(log)
-    w.writerow(["iter", "loss", "dice_loss", "ce", "heatmap", "lr", "sec"])
-    best, t0, it = -1.0, time.time(), 0
+    if not it:
+        w.writerow(["iter", "loss", "dice_loss", "ce", "heatmap", "lr", "sec"])
+    t0 = time.time()
     for batch in infinite(loader):
         if it >= total:
             break
@@ -108,21 +139,26 @@ def main():
                   f"hm {float(losses['heatmap']):.4f}  {time.time() - t0:.0f}s", flush=True)
 
         if it % t["val_every"] == 0 or it == total:
-            s = summarize(evaluate_files(model, va, cfg))
+            print(f"[val] checking {len(va)} validation scans...", flush=True)
+            s = summarize(evaluate_files(model, va, val_cfg))
             score = s["dice_mean"] + s["lm_f1"] - 0.01 * (s["lm_err_mm_mean"] if s["lm_f1"] > 0 else 100)
             hist["val_iter"].append(it)
             hist["val_dice"].append(s["dice_mean"])
             hist["val_err"].append(s["lm_err_mm_mean"])
             hist["val_f1"].append(s["lm_f1"])
-            print(f"[val] it {it}  dice {s['dice_mean']:.4f}  hd95 {s['hd95_mm_mean']:.2f}mm  "
-                  f"lm F1 {s['lm_f1']:.3f}  err {s['lm_err_mm_mean']:.2f}mm", flush=True)
-            ckpt = {"model": model.state_dict(), "config": cfg, "iteration": it, "val": s}
-            torch.save(ckpt, os.path.join(out, "last.pt"))
+            print(f"[val] it {it}  dice {s['dice_mean']:.4f}  lm F1 {s['lm_f1']:.3f}  "
+                  f"err {s['lm_err_mm_mean']:.2f}mm", flush=True)
             if score > best:
                 best = score
-                torch.save(ckpt, os.path.join(out, "best.pt"))
+                torch.save({"model": model.state_dict(), "config": cfg, "iteration": it, "val": s},
+                           os.path.join(out, "best.pt.tmp"))
+                os.replace(os.path.join(out, "best.pt.tmp"), os.path.join(out, "best.pt"))
                 with open(os.path.join(out, "best_val.json"), "w") as f:
                     json.dump({"iteration": it, **s}, f, indent=2)
+                print(f"[val] new best model saved (iteration {it})", flush=True)
+            save_state(last_path, s)
+        elif it % save_every == 0:
+            save_state(last_path)
     log.close()
     with open(os.path.join(out, "history.json"), "w") as f:
         json.dump(hist, f)
