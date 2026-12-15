@@ -2,10 +2,11 @@
 SpineNav3D .npz format: canonical RAS orientation, isotropic resampling, HU image,
 vertebra instance labels and per-vertebra centroids.
 
-Memory-safe: volumes are read in their stored integer type (no float64 copy), reoriented
-with views, and resampled one axis at a time, shrinking first, so even very long
-whole-spine CTs fit easily in Colab's 12 GB of RAM. One failing case is logged and
-skipped instead of stopping the run. Finished cases are skipped on re-runs.
+Memory-safe: volumes are read in their stored type (no extra float64 copy), reoriented
+with views and resampled one axis at a time, shrinking first. Each scan is processed in
+its own process, so memory is fully released between scans and a scan too large for the
+machine is skipped and logged instead of stopping the run. Finished scans are skipped on
+re-runs, and files are written atomically, so an interrupted run never leaves a broken one.
 
 Centroids are computed as the centre of mass of each vertebra label after resampling,
 which avoids depending on the slightly different centroid-JSON conventions between
@@ -18,8 +19,8 @@ import gc
 import glob
 import json
 import os
+import subprocess
 import sys
-import traceback
 
 import numpy as np
 from tqdm import tqdm
@@ -87,13 +88,41 @@ def find_pairs(root):
     return pairs
 
 
+def process_one(ct_path, msk_path, out_path, spacing):
+    stem = os.path.basename(out_path)[:-4]
+    ct, sp, (slope, inter) = load_nifti_lowmem(ct_path)
+    ct = resample_separable(ct, sp, spacing, order=1) * np.float32(slope) + np.float32(inter)
+    gc.collect()
+    msk, sp_m, _ = load_nifti_lowmem(msk_path)
+    msk = resample_separable(msk.astype(np.uint8, copy=False), sp_m, spacing, order=0)
+    if ct.shape != msk.shape:  # rounding can differ by a voxel: crop to common size
+        s = tuple(min(a, b) for a, b in zip(ct.shape, msk.shape))
+        ct, msk = ct[: s[0], : s[1], : s[2]], msk[: s[0], : s[1], : s[2]]
+    ids, cents = instance_centroids(msk)
+    if not len(ids):
+        return
+    order = np.argsort(-cents[:, 0])      # 1..N ordered superior -> inferior
+    inst = np.zeros_like(msk)
+    for new, k in enumerate(order, start=1):
+        inst[msk == ids[k]] = new
+    tmp = out_path[:-4] + ".tmp.npz"       # write then rename: never leaves a half-written case
+    save_case(tmp, ct.astype(np.float32), inst, cents[order], (spacing,) * 3, stem)
+    os.replace(tmp, out_path)
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--root", required=True)
+    ap.add_argument("--root")
     ap.add_argument("--out", default="data/verse")
     ap.add_argument("--spacing", type=float, default=2.0)
     ap.add_argument("--max-cases", type=int, default=None)
+    ap.add_argument("--one", nargs=3, metavar=("CT", "MASK", "OUT"), help=argparse.SUPPRESS)
     args = ap.parse_args()
+    if args.one:
+        process_one(*args.one, args.spacing)
+        return
+    if not args.root:
+        ap.error("--root is required")
     os.makedirs(args.out, exist_ok=True)
 
     pairs = find_pairs(args.root)[: args.max_cases]
@@ -104,35 +133,18 @@ def main():
         out_name = f"{stem}.npz"
         low = ct_path.lower()
         part = "test" if "test" in low else ("val" if "validation" in low else "train")
+        if not os.path.exists(os.path.join(args.out, out_name)):
+            # each scan runs in its own process: memory is fully released afterwards, and a
+            # scan too large for this machine is skipped instead of killing the whole run
+            r = subprocess.run([sys.executable, os.path.abspath(__file__), "--one", ct_path, msk_path,
+                                os.path.join(args.out, out_name), "--spacing", str(args.spacing)])
+            if r.returncode != 0:
+                why = "out of memory" if r.returncode in (-9, 137) else f"exit code {r.returncode}"
+                failed.append(stem)
+                print(f"\nskipped {stem} ({why})", flush=True)
+                continue
         if os.path.exists(os.path.join(args.out, out_name)):
             split[part].append(out_name)
-            continue
-        try:
-            ct, sp, (slope, inter) = load_nifti_lowmem(ct_path)
-            ct = resample_separable(ct, sp, args.spacing, order=1) * np.float32(slope) + np.float32(inter)
-            msk, sp_m, _ = load_nifti_lowmem(msk_path)
-            msk = resample_separable(msk.astype(np.uint8, copy=False), sp_m, args.spacing, order=0)
-            if ct.shape != msk.shape:  # rounding can differ by a voxel: crop to common size
-                s = tuple(min(a, b) for a, b in zip(ct.shape, msk.shape))
-                ct, msk = ct[: s[0], : s[1], : s[2]], msk[: s[0], : s[1], : s[2]]
-            ids, cents = instance_centroids(msk)
-            if not len(ids):
-                continue
-            order = np.argsort(-cents[:, 0])      # 1..N ordered superior -> inferior
-            inst = np.zeros_like(msk)
-            for new, k in enumerate(order, start=1):
-                inst[msk == ids[k]] = new
-            save_case(os.path.join(args.out, out_name), ct.astype(np.float32), inst, cents[order],
-                      (args.spacing,) * 3, stem)
-            split[part].append(out_name)
-        except Exception as e:  # one bad scan must not stop the whole dataset
-            failed.append(stem)
-            print(f"\nskipped {stem}: {e}", flush=True)
-            traceback.print_exc()
-        finally:
-            for v in ("ct", "msk", "inst"):
-                locals().pop(v, None)
-            gc.collect()
 
     if failed:
         print(f"{len(failed)} case(s) skipped: {failed}")
