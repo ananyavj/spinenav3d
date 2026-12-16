@@ -89,11 +89,11 @@ def instance_from_landmarks(bone: np.ndarray, landmarks: np.ndarray, spacing) ->
     """Split a binary bone mask into vertebra instances by assigning every bone voxel to
     its nearest detected centroid (a geodesic-free Voronoi partition). Label k = k-th
     landmark ordered superior -> inferior."""
-    inst = np.zeros(bone.shape, dtype=np.uint8)
+    inst = np.zeros(bone.shape, dtype=np.uint16)
     if len(landmarks) == 0 or not bone.any():
         return inst
     seeds = np.ones(bone.shape, dtype=bool)
-    seed_lab = np.zeros(bone.shape, dtype=np.uint8)
+    seed_lab = np.zeros(bone.shape, dtype=np.uint16)
     for k, p in enumerate(np.round(landmarks).astype(int), start=1):
         p = np.clip(p, 0, np.asarray(bone.shape) - 1)
         seeds[tuple(p)] = False

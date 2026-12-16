@@ -46,6 +46,21 @@ def test_metrics():
     assert m["tp"] == 2 and m["fp"] == 1 and m["fn"] == 0 and abs(m["mean_error_mm"] - 0.5) < 1e-6
 
 
+def test_matching_prefers_more_valid_matches():
+    # uncapped Hungarian would pair p0-g1 and p1-g0 (total 22 < 27) leaving one pair > 20 mm;
+    # the capped version keeps both pairs within 20 mm
+    pred = [[0, 0, 0], [15, 0, 0]]
+    gt = [[19, 0, 0], [-2, 0, 0]]
+    m = match_landmarks(pred, gt, (1, 1, 1), 20)
+    assert m["tp"] == 2
+
+
+def test_instance_labels_do_not_overflow():
+    bone = np.ones((4, 4, 300), bool)
+    lms = np.stack([np.full(300, 2.0), np.full(300, 2.0), np.arange(300.0)], 1)
+    assert instance_from_landmarks(bone, lms, (1, 1, 1)).max() == 300
+
+
 def test_instance_from_landmarks():
     bone = np.zeros((40, 10, 10), bool)
     bone[2:18], bone[22:38] = True, True

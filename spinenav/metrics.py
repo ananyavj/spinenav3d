@@ -54,7 +54,9 @@ def match_landmarks(pred_vox: np.ndarray, gt_vox: np.ndarray, spacing, max_dist_
                 "precision": 0.0 if len(p) else 1.0, "recall": 0.0 if len(g) else 1.0,
                 "f1": 0.0, "mean_error_mm": float("nan")}
     d = np.linalg.norm(p[:, None] - g[None], axis=-1)
-    r, c = linear_sum_assignment(d)
+    # pairs beyond the limit get a prohibitive cost, so the assignment maximises the number of
+    # valid matches first (an uncapped total-distance optimum can trade a valid match away)
+    r, c = linear_sum_assignment(np.where(d <= max_dist_mm, d, 1e6 + d))
     ok = d[r, c] <= max_dist_mm
     errors = d[r, c][ok]
     tp = int(ok.sum())
