@@ -4,6 +4,8 @@
 
 One 3D network **segments vertebrae and detects their centroids** in CT. The outputs are turned into **patient-specific 3D surface models** (STL). The same CT is then used to **synthesise fluoroscopy images (DRRs)** and to **register the 3D CT to a 2D X-ray**, which is the core step of image-guided spine surgery.
 
+**On 72 held-out real spine CTs (VerSe'20 test split):** bone Dice **0.90**, **98.4%** of vertebrae detected, centroids located to **1.75 mm** (median).
+
 ![CI](https://github.com/ananyavj/spinenav3d/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue) ![PyTorch](https://img.shields.io/badge/PyTorch-2.x-ee4c2c) ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -38,11 +40,28 @@ flowchart LR
 
 ## Results
 
-> ⚠️ **These numbers are on procedurally generated CT phantoms** (`spinenav/data/synthetic.py`), not on patient data. They show that the pipeline is correct and trains end to end; they are *not* clinical performance. Real CT is much harder (metal, fractures, transitional vertebrae, varying field of view). See [Training on real CT](#training-on-real-ct-verse) to reproduce on VerSe.
+### Real CT: VerSe'20
 
 <!-- VERSE_RESULTS_START -->
-**Real CT (VerSe'20): pending.** Run [`notebooks/verse_colab.ipynb`](notebooks/verse_colab.ipynb) on a free Colab GPU. It downloads VerSe'20, trains, evaluates on the official test split and replaces this block with the results.
+**Real CT: VerSe'20 official test split (72 of 72 test CTs, 2 mm isotropic)**, trained on a free Colab T4 after synthetic pre-training; landmark settings tuned on validation scans only (threshold 0.5, min spacing 6.0 mm).
+
+| Metric | Value |
+|---|---|
+| Bone Dice | **0.902 ± 0.034** |
+| HD95 / ASSD | 10.20 / 1.82 mm |
+| Vertebra detection precision / recall @ 20 mm | 0.941 / 0.984 |
+| Centroid localisation error, mean / median / p95 | 2.13 / 1.75 / 4.27 mm |
+
+<img src="assets/verse_example_0.png" width="49%"> <img src="assets/verse_example_1.png" width="49%">
 <!-- VERSE_RESULTS_END -->
+
+Training: 121 training scans (VerSe training split plus 60 scans moved from its validation split), 20 validation scans for checkpoint selection and threshold tuning, and the 72 official test scans used once. 6,000 iterations, about 1.5 GPU-hours. The mean HD95 is pulled up by a few difficult scans; the ASSD of 1.8 mm reflects typical surface accuracy. Per-scan results: [`assets/verse_per_case.csv`](assets/verse_per_case.csv).
+
+<p align="center"><img src="assets/verse_training_curves.png" width="95%"></p>
+
+### Synthetic phantoms (pipeline check)
+
+> These numbers come from procedurally generated CT phantoms (`spinenav/data/synthetic.py`). They show that every part of the pipeline works end to end, and run on a laptop CPU in 15 minutes; they are not clinical performance.
 
 **Synthetic segmentation + landmarks.** Held-out test set of 6 volumes (80³ voxels at 2 mm, 32 vertebrae). Model: 2.0 M parameters, 500 iterations, **15 min on a 2-core CPU**.
 
@@ -127,7 +146,11 @@ Training happens once and produces one file, `best.pt`. Inference runs on any la
 python scripts/predict.py --ckpt best.pt --input scan.nii.gz --out outputs/scan   # NIfTI, DICOM folder or .npz
 ```
 
-Trained weights are published as a GitHub Release asset, not committed to git.
+The trained VerSe model (`final_model.pt`, about 30 MB, with the tuned detection settings built in) is published as a [GitHub Release](https://github.com/ananyavj/spinenav3d/releases/latest) rather than committed to git:
+
+```bash
+curl -L -o final_model.pt https://github.com/ananyavj/spinenav3d/releases/latest/download/final_model.pt
+```
 
 ## Design decisions
 
@@ -170,7 +193,8 @@ tests/               15 pytest tests (geometry, metrics, model, data)
 
 ## Limitations & roadmap
 
-- [ ] Run the VerSe'20 notebook and report real-CT numbers; add per-vertebra labelling (C1–L5 classification head or a graph or sequence model over detected centroids)
+- [x] Train and evaluate on real CT (VerSe'20 test split, above)
+- [ ] Add per-vertebra labelling (C1–L5 classification head or a graph or sequence model over detected centroids)
 - [ ] Compare against nnU-Net and MONAI SwinUNETR baselines
 - [ ] Statistical Shape Model (PCA over vertebra meshes) for shape priors and completion of partial vertebrae
 - [ ] Learned 2D/3D registration (pose regression from DRRs, then intensity refinement) and evaluation on real fluoroscopy, e.g. the DeepFluoro dataset

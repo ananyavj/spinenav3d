@@ -286,15 +286,15 @@ nav.main>a:hover,nav.main>div>button:hover,nav.main>div.open>button{background:v
 </style>
 <section id="results">
   <div class="wrap">
-    <h2>Results so far</h2>
-    <p class="lede">These numbers are from a held-out test set of 6 CT volumes (32 vertebrae). The model trained for 15 minutes on a laptop-class CPU.</p>
+    <h2>Results on real spine CT</h2>
+    <p class="lede">Measured on the 72 held-out test scans of VerSe'20, a public benchmark of real spine CTs from the MICCAI challenge. None of these scans were used for training or tuning.</p>
     <div class="kpis">
-      <div class="kpi"><b>0.982</b><span>bone Dice score</span></div>
-      <div class="kpi"><b>32/32</b><span>vertebrae detected</span></div>
-      <div class="kpi"><b>0.70 mm</b><span>mean centroid error</span></div>
-      <div class="kpi"><b>0.14 mm</b><span>registration error (mTRE), 10/10 succeeded</span></div>
+      <div class="kpi"><b>0.90</b><span>bone Dice score</span></div>
+      <div class="kpi"><b>98.4%</b><span>of vertebrae detected</span></div>
+      <div class="kpi"><b>1.75 mm</b><span>median error in locating each vertebra's centre</span></div>
+      <div class="kpi"><b>0.14 mm</b><span>CT-to-X-ray registration error, on simulated X-rays</span></div>
     </div>
-    <p class="note">The test data are procedurally generated CT phantoms, which shows the pipeline is correct end to end. They are not patient scans. Training on the public VerSe spine CT dataset is next: a ready-to-run Colab notebook is in <code>notebooks/</code>. <img src="img/training_curves.png" alt="Training loss, validation Dice and landmark error curves" loading="lazy" style="display:block;width:100%;margin-top:14px;border-radius:8px;background:#fff"></p>
+    <p class="note">Trained on 121 real CT scans in about 1.5 hours on a free Google Colab GPU. Detection settings were tuned on separate validation scans. The registration figure uses simulated X-rays, since VerSe has no matching real X-rays. The full notebook to reproduce this is in <code>notebooks/</code>. <img src="img/verse_example_0.png" alt="Real CT scan with ground-truth and predicted vertebrae, from the VerSe test set" loading="lazy" style="display:block;width:100%;margin-top:14px;border-radius:8px;background:#fff"></p>
   </div>
 </section>
 
