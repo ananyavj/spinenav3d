@@ -6,6 +6,8 @@ One 3D network **segments vertebrae and detects their centroids** in CT. The out
 
 **On 72 held-out real spine CTs (VerSe'20 test split):** bone Dice **0.90**, **98.4%** of vertebrae detected, centroids located to **1.75 mm** (median).
 
+**[Try the live demo](https://huggingface.co/spaces/ananyavj/spinenav3d)** · **[Project website](https://ananyavj.github.io/spinenav3d/)**
+
 ![CI](https://github.com/ananyavj/spinenav3d/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue) ![PyTorch](https://img.shields.io/badge/PyTorch-2.x-ee4c2c) ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -140,7 +142,7 @@ python scripts/evaluate.py --ckpt runs/verse_2mm/best.pt --split test --figures 
 
 ## Using a trained model
 
-The trained VerSe model is kept private: try it in the live demo instead (link above, under the website). To use the pipeline on your own data, train a model with [`notebooks/verse_colab.ipynb`](notebooks/verse_colab.ipynb) (about 3 hours on a free Colab GPU, mostly unattended). The notebook saves `final_model.pt`, which runs on any laptop CPU:
+The trained VerSe model is kept private: try it in the [live demo](https://huggingface.co/spaces/ananyavj/spinenav3d) instead. To use the pipeline on your own data, train a model with [`notebooks/verse_colab.ipynb`](notebooks/verse_colab.ipynb) (about 3 hours on a free Colab GPU, mostly unattended). The notebook saves `final_model.pt`, which runs on any laptop CPU:
 
 ```bash
 python scripts/predict.py --ckpt final_model.pt --input scan.nii.gz --out outputs/scan   # NIfTI, DICOM folder or .npz

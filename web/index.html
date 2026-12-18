@@ -65,6 +65,7 @@ nav.main>a:hover,nav.main>div>button:hover,nav.main>div.open>button{background:v
       <a href="#spine">The Spine</a>
       <a href="#project">The Project</a>
       <a href="#results">Results</a>
+      <a href="https://huggingface.co/spaces/ananyavj/spinenav3d">Try the AI</a>
     </nav>
     <div class="hcta"><a class="btn" href="https://github.com/ananyavj/spinenav3d">View on GitHub</a></div>
     <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2"/></svg></button>
@@ -96,7 +97,7 @@ nav.main>a:hover,nav.main>div>button:hover,nav.main>div.open>button{background:v
         <li><b id="s-mus">426</b><span>muscles and muscle parts</span></li>
         <li><b>24</b><span>vertebrae + sacrum, discs included</span></li>
       </ul>
-      <div class="cta"><a class="btn" href="#explorer">Open the 3D body</a><a class="btn ghost" href="#project">How the AI works</a></div>
+      <div class="cta"><a class="btn" href="https://huggingface.co/spaces/ananyavj/spinenav3d">Try the AI on a CT scan</a><a class="btn ghost" href="#explorer">Open the 3D body</a><a class="btn ghost" href="#project">How it works</a></div>
     </div>
     <figure class="heroart" style="margin:0">
       <img src="img/hero.png" alt="3D anatomical model of the human skeleton with the back muscles, viewed from behind, with the vertebral column and ribs" width="608" height="1300">
@@ -294,6 +295,7 @@ nav.main>a:hover,nav.main>div>button:hover,nav.main>div.open>button{background:v
       <div class="kpi"><b>1.75 mm</b><span>median error in locating each vertebra's centre</span></div>
       <div class="kpi"><b>0.14 mm</b><span>CT-to-X-ray registration error, on simulated X-rays</span></div>
     </div>
+    <p style="margin:0 0 24px"><a class="btn" href="https://huggingface.co/spaces/ananyavj/spinenav3d">Try the AI yourself: run it on a real CT scan</a></p>
     <p class="note">Trained on 121 real CT scans in about 1.5 hours on a free Google Colab GPU. Detection settings were tuned on separate validation scans. The registration figure uses simulated X-rays, since VerSe has no matching real X-rays. The full notebook to reproduce this is in <code>notebooks/</code>. <img src="img/verse_example_0.png" alt="Real CT scan with ground-truth and predicted vertebrae, from the VerSe test set" loading="lazy" style="display:block;width:100%;margin-top:14px;border-radius:8px;background:#fff"></p>
   </div>
 </section>
