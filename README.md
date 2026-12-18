@@ -138,18 +138,12 @@ python scripts/evaluate.py --ckpt runs/verse_2mm/best.pt --split test --figures 
 
 `prepare_verse.py` reorients to RAS and resamples (linear for CT, nearest for labels). It computes centroids as each label's centre of mass, orders vertebrae superior → inferior and keeps VerSe's official training/validation/test split. For large real CTs, `cache_size` in `configs/verse.yaml` keeps only a few volumes in RAM per worker. The `--init` flag fine-tunes from the synthetic model (sim-to-real pre-training).
 
-## Using a trained model (no Colab needed)
+## Using a trained model
 
-Training happens once and produces one file, `best.pt`. Inference runs on any laptop CPU:
-
-```bash
-python scripts/predict.py --ckpt best.pt --input scan.nii.gz --out outputs/scan   # NIfTI, DICOM folder or .npz
-```
-
-The trained VerSe model (`final_model.pt`, about 30 MB, with the tuned detection settings built in) is published as a [GitHub Release](https://github.com/ananyavj/spinenav3d/releases/latest) rather than committed to git:
+The trained VerSe model is kept private: try it in the live demo instead (link above, under the website). To use the pipeline on your own data, train a model with [`notebooks/verse_colab.ipynb`](notebooks/verse_colab.ipynb) (about 3 hours on a free Colab GPU, mostly unattended). The notebook saves `final_model.pt`, which runs on any laptop CPU:
 
 ```bash
-curl -L -o final_model.pt https://github.com/ananyavj/spinenav3d/releases/latest/download/final_model.pt
+python scripts/predict.py --ckpt final_model.pt --input scan.nii.gz --out outputs/scan   # NIfTI, DICOM folder or .npz
 ```
 
 ## Design decisions
